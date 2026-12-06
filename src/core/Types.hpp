@@ -35,4 +35,8 @@ constexpr RobotId ANY_ROBOT = -1;
 // path[0] = position de départ. Une fois arrivé, le robot reste sur path.back().
 using Path = std::vector<Cell>;
 
+inline void hashCombine(std::size_t& seed, std::size_t h) {
+    seed ^= h + 0x9e3779b9 + (seed << 6) + (seed >> 2);
+}
+
 }  // namespace mapf

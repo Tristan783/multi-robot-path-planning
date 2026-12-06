@@ -34,11 +34,13 @@ _deps/sfml-build/src/SFML/System/CMakeFiles/sfml-system.dir/Err.cpp.obj: _deps/s
   C:/mingw64/include/c++/15.2.0/bits/hash_bytes.h \
   C:/mingw64/include/c++/15.2.0/bits/invoke.h \
   C:/mingw64/include/c++/15.2.0/bits/ios_base.h \
+  C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h \
   C:/mingw64/include/c++/15.2.0/bits/locale_classes.h \
   C:/mingw64/include/c++/15.2.0/bits/locale_classes.tcc \
   C:/mingw64/include/c++/15.2.0/bits/locale_facets.h \
   C:/mingw64/include/c++/15.2.0/bits/locale_facets.tcc \
   C:/mingw64/include/c++/15.2.0/bits/localefwd.h \
+  C:/mingw64/include/c++/15.2.0/bits/max_size_type.h \
   C:/mingw64/include/c++/15.2.0/bits/memory_resource.h \
   C:/mingw64/include/c++/15.2.0/bits/memoryfwd.h \
   C:/mingw64/include/c++/15.2.0/bits/move.h \
@@ -51,6 +53,9 @@ _deps/sfml-build/src/SFML/System/CMakeFiles/sfml-system.dir/Err.cpp.obj: _deps/s
   C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h \
   C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h \
   C:/mingw64/include/c++/15.2.0/bits/range_access.h \
+  C:/mingw64/include/c++/15.2.0/bits/ranges_base.h \
+  C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h \
+  C:/mingw64/include/c++/15.2.0/bits/ranges_util.h \
   C:/mingw64/include/c++/15.2.0/bits/refwrap.h \
   C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h \
   C:/mingw64/include/c++/15.2.0/bits/std_abs.h \
@@ -72,6 +77,7 @@ _deps/sfml-build/src/SFML/System/CMakeFiles/sfml-system.dir/Err.cpp.obj: _deps/s
   C:/mingw64/include/c++/15.2.0/cctype \
   C:/mingw64/include/c++/15.2.0/cerrno \
   C:/mingw64/include/c++/15.2.0/clocale \
+  C:/mingw64/include/c++/15.2.0/compare \
   C:/mingw64/include/c++/15.2.0/concepts \
   C:/mingw64/include/c++/15.2.0/cstddef \
   C:/mingw64/include/c++/15.2.0/cstdio \
@@ -90,6 +96,7 @@ _deps/sfml-build/src/SFML/System/CMakeFiles/sfml-system.dir/Err.cpp.obj: _deps/s
   C:/mingw64/include/c++/15.2.0/ios \
   C:/mingw64/include/c++/15.2.0/iosfwd \
   C:/mingw64/include/c++/15.2.0/new \
+  C:/mingw64/include/c++/15.2.0/numbers \
   C:/mingw64/include/c++/15.2.0/ostream \
   C:/mingw64/include/c++/15.2.0/pstl/pstl_config.h \
   C:/mingw64/include/c++/15.2.0/stdexcept \
@@ -180,7 +187,9 @@ _deps/sfml-build/src/SFML/System/CMakeFiles/sfml-system.dir/FileInputStream.cpp.
   C:/mingw64/include/c++/15.2.0/bits/functional_hash.h \
   C:/mingw64/include/c++/15.2.0/bits/hash_bytes.h \
   C:/mingw64/include/c++/15.2.0/bits/invoke.h \
+  C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h \
   C:/mingw64/include/c++/15.2.0/bits/localefwd.h \
+  C:/mingw64/include/c++/15.2.0/bits/max_size_type.h \
   C:/mingw64/include/c++/15.2.0/bits/memory_resource.h \
   C:/mingw64/include/c++/15.2.0/bits/memoryfwd.h \
   C:/mingw64/include/c++/15.2.0/bits/move.h \
@@ -190,6 +199,9 @@ _deps/sfml-build/src/SFML/System/CMakeFiles/sfml-system.dir/FileInputStream.cpp.
   C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h \
   C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h \
   C:/mingw64/include/c++/15.2.0/bits/range_access.h \
+  C:/mingw64/include/c++/15.2.0/bits/ranges_base.h \
+  C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h \
+  C:/mingw64/include/c++/15.2.0/bits/ranges_util.h \
   C:/mingw64/include/c++/15.2.0/bits/refwrap.h \
   C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h \
   C:/mingw64/include/c++/15.2.0/bits/std_abs.h \
@@ -209,6 +221,7 @@ _deps/sfml-build/src/SFML/System/CMakeFiles/sfml-system.dir/FileInputStream.cpp.
   C:/mingw64/include/c++/15.2.0/cctype \
   C:/mingw64/include/c++/15.2.0/cerrno \
   C:/mingw64/include/c++/15.2.0/clocale \
+  C:/mingw64/include/c++/15.2.0/compare \
   C:/mingw64/include/c++/15.2.0/concepts \
   C:/mingw64/include/c++/15.2.0/cstddef \
   C:/mingw64/include/c++/15.2.0/cstdio \
@@ -223,6 +236,7 @@ _deps/sfml-build/src/SFML/System/CMakeFiles/sfml-system.dir/FileInputStream.cpp.
   C:/mingw64/include/c++/15.2.0/initializer_list \
   C:/mingw64/include/c++/15.2.0/iosfwd \
   C:/mingw64/include/c++/15.2.0/new \
+  C:/mingw64/include/c++/15.2.0/numbers \
   C:/mingw64/include/c++/15.2.0/pstl/pstl_config.h \
   C:/mingw64/include/c++/15.2.0/stdlib.h \
   C:/mingw64/include/c++/15.2.0/string \
@@ -640,6 +654,7 @@ _deps/sfml-build/src/SFML/System/CMakeFiles/sfml-system.dir/String.cpp.obj: _dep
   C:/mingw64/include/c++/15.2.0/bits/hash_bytes.h \
   C:/mingw64/include/c++/15.2.0/bits/invoke.h \
   C:/mingw64/include/c++/15.2.0/bits/ios_base.h \
+  C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h \
   C:/mingw64/include/c++/15.2.0/bits/locale_classes.h \
   C:/mingw64/include/c++/15.2.0/bits/locale_classes.tcc \
   C:/mingw64/include/c++/15.2.0/bits/locale_conv.h \
@@ -648,6 +663,7 @@ _deps/sfml-build/src/SFML/System/CMakeFiles/sfml-system.dir/String.cpp.obj: _dep
   C:/mingw64/include/c++/15.2.0/bits/locale_facets_nonio.h \
   C:/mingw64/include/c++/15.2.0/bits/locale_facets_nonio.tcc \
   C:/mingw64/include/c++/15.2.0/bits/localefwd.h \
+  C:/mingw64/include/c++/15.2.0/bits/max_size_type.h \
   C:/mingw64/include/c++/15.2.0/bits/memory_resource.h \
   C:/mingw64/include/c++/15.2.0/bits/memoryfwd.h \
   C:/mingw64/include/c++/15.2.0/bits/move.h \
@@ -658,6 +674,11 @@ _deps/sfml-build/src/SFML/System/CMakeFiles/sfml-system.dir/String.cpp.obj: _dep
   C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h \
   C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h \
   C:/mingw64/include/c++/15.2.0/bits/range_access.h \
+  C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h \
+  C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h \
+  C:/mingw64/include/c++/15.2.0/bits/ranges_base.h \
+  C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h \
+  C:/mingw64/include/c++/15.2.0/bits/ranges_util.h \
   C:/mingw64/include/c++/15.2.0/bits/refwrap.h \
   C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h \
   C:/mingw64/include/c++/15.2.0/bits/std_abs.h \
@@ -684,6 +705,7 @@ _deps/sfml-build/src/SFML/System/CMakeFiles/sfml-system.dir/String.cpp.obj: _dep
   C:/mingw64/include/c++/15.2.0/cctype \
   C:/mingw64/include/c++/15.2.0/cerrno \
   C:/mingw64/include/c++/15.2.0/clocale \
+  C:/mingw64/include/c++/15.2.0/compare \
   C:/mingw64/include/c++/15.2.0/concepts \
   C:/mingw64/include/c++/15.2.0/cstddef \
   C:/mingw64/include/c++/15.2.0/cstdio \
@@ -705,6 +727,7 @@ _deps/sfml-build/src/SFML/System/CMakeFiles/sfml-system.dir/String.cpp.obj: _dep
   C:/mingw64/include/c++/15.2.0/iterator \
   C:/mingw64/include/c++/15.2.0/locale \
   C:/mingw64/include/c++/15.2.0/new \
+  C:/mingw64/include/c++/15.2.0/numbers \
   C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h \
   C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h \
   C:/mingw64/include/c++/15.2.0/pstl/pstl_config.h \
@@ -2308,11 +2331,13 @@ _deps/sfml-build/src/SFML/System/CMakeFiles/sfml-system.dir/Win32/ThreadImpl.cpp
   C:/mingw64/include/c++/15.2.0/bits/hash_bytes.h \
   C:/mingw64/include/c++/15.2.0/bits/invoke.h \
   C:/mingw64/include/c++/15.2.0/bits/ios_base.h \
+  C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h \
   C:/mingw64/include/c++/15.2.0/bits/locale_classes.h \
   C:/mingw64/include/c++/15.2.0/bits/locale_classes.tcc \
   C:/mingw64/include/c++/15.2.0/bits/locale_facets.h \
   C:/mingw64/include/c++/15.2.0/bits/locale_facets.tcc \
   C:/mingw64/include/c++/15.2.0/bits/localefwd.h \
+  C:/mingw64/include/c++/15.2.0/bits/max_size_type.h \
   C:/mingw64/include/c++/15.2.0/bits/memory_resource.h \
   C:/mingw64/include/c++/15.2.0/bits/memoryfwd.h \
   C:/mingw64/include/c++/15.2.0/bits/move.h \
@@ -2325,6 +2350,9 @@ _deps/sfml-build/src/SFML/System/CMakeFiles/sfml-system.dir/Win32/ThreadImpl.cpp
   C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h \
   C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h \
   C:/mingw64/include/c++/15.2.0/bits/range_access.h \
+  C:/mingw64/include/c++/15.2.0/bits/ranges_base.h \
+  C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h \
+  C:/mingw64/include/c++/15.2.0/bits/ranges_util.h \
   C:/mingw64/include/c++/15.2.0/bits/refwrap.h \
   C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h \
   C:/mingw64/include/c++/15.2.0/bits/std_abs.h \
@@ -2347,6 +2375,7 @@ _deps/sfml-build/src/SFML/System/CMakeFiles/sfml-system.dir/Win32/ThreadImpl.cpp
   C:/mingw64/include/c++/15.2.0/cctype \
   C:/mingw64/include/c++/15.2.0/cerrno \
   C:/mingw64/include/c++/15.2.0/clocale \
+  C:/mingw64/include/c++/15.2.0/compare \
   C:/mingw64/include/c++/15.2.0/concepts \
   C:/mingw64/include/c++/15.2.0/cstddef \
   C:/mingw64/include/c++/15.2.0/cstdio \
@@ -2365,6 +2394,7 @@ _deps/sfml-build/src/SFML/System/CMakeFiles/sfml-system.dir/Win32/ThreadImpl.cpp
   C:/mingw64/include/c++/15.2.0/ios \
   C:/mingw64/include/c++/15.2.0/iosfwd \
   C:/mingw64/include/c++/15.2.0/new \
+  C:/mingw64/include/c++/15.2.0/numbers \
   C:/mingw64/include/c++/15.2.0/ostream \
   C:/mingw64/include/c++/15.2.0/pstl/pstl_config.h \
   C:/mingw64/include/c++/15.2.0/stdexcept \
@@ -3014,9 +3044,9 @@ C:/mingw64/include/c++/15.2.0/locale:
 
 C:/mingw64/include/c++/15.2.0/ctime:
 
-C:/mingw64/include/c++/15.2.0/bits/locale_facets_nonio.tcc:
+C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h:
 
-C:/mingw64/include/c++/15.2.0/bits/codecvt.h:
+C:/mingw64/include/c++/15.2.0/bits/locale_facets_nonio.tcc:
 
 C:/mingw64/include/c++/15.2.0/algorithm:
 
@@ -3248,8 +3278,6 @@ C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/vaesintrin.h:
 
 C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/usermsrintrin.h:
 
-C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/uintrintrin.h:
-
 C:/mingw64/include/c++/15.2.0/bits/stream_iterator.h:
 
 C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/tsxldtrkintrin.h:
@@ -3266,23 +3294,17 @@ C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/sm3intrin.h:
 
 C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/shaintrin.h:
 
-C:/mingw64/include/c++/15.2.0/bits/uniform_int_dist.h:
+C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/wbnoinvdintrin.h:
 
-C:/mingw64/x86_64-w64-mingw32/include/winbase.h:
+C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/rtmintrin.h:
 
-C:/mingw64/x86_64-w64-mingw32/include/reason.h:
+C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/raointintrin.h:
 
-C:/mingw64/x86_64-w64-mingw32/include/corecrt_wstdlib.h:
+C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/prfchiintrin.h:
 
-C:/mingw64/x86_64-w64-mingw32/include/corecrt_wctype.h:
+C:/mingw64/x86_64-w64-mingw32/include/namedpipeapi.h:
 
-C:/mingw64/include/c++/15.2.0/bits/basic_string.tcc:
-
-C:/mingw64/x86_64-w64-mingw32/include/winsmcrd.h:
-
-C:/mingw64/x86_64-w64-mingw32/include/mmeapi.h:
-
-C:/mingw64/x86_64-w64-mingw32/include/limits.h:
+C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/pmmintrin.h:
 
 C:/mingw64/x86_64-w64-mingw32/include/apisetcconv.h:
 
@@ -3322,6 +3344,10 @@ C:/mingw64/x86_64-w64-mingw32/include/psdk_inc/_wsa_errnos.h:
 
 C:/mingw64/include/c++/15.2.0/bits/nested_exception.h:
 
+C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/popcntintrin.h:
+
+_deps/sfml-src/include/SFML/Config.hpp:
+
 C:/mingw64/x86_64-w64-mingw32/include/sdks/_mingw_ddk.h:
 
 C:/mingw64/include/c++/15.2.0/ostream:
@@ -3360,8 +3386,6 @@ _deps/sfml-src/include/SFML/System/Sleep.hpp:
 
 C:/mingw64/include/c++/15.2.0/bits/postypes.h:
 
-C:/mingw64/include/c++/15.2.0/debug/debug.h:
-
 C:/mingw64/include/c++/15.2.0/cwchar:
 
 C:/mingw64/include/c++/15.2.0/stdlib.h:
@@ -3372,6 +3396,8 @@ C:/mingw64/include/c++/15.2.0/cstddef:
 
 C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/immintrin.h:
 
+C:/mingw64/include/c++/15.2.0/debug/debug.h:
+
 C:/mingw64/include/c++/15.2.0/typeinfo:
 
 C:/mingw64/x86_64-w64-mingw32/include/wchar.h:
@@ -3380,13 +3406,45 @@ C:/mingw64/x86_64-w64-mingw32/include/prsht.h:
 
 C:/mingw64/include/c++/15.2.0/bits/string_view.tcc:
 
-C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/tbmintrin.h:
+C:/mingw64/x86_64-w64-mingw32/include/securityappcontainer.h:
 
-C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2bf16intrin.h:
+C:/mingw64/include/c++/15.2.0/x86_64-w64-mingw32/bits/ctype_inline.h:
+
+C:/mingw64/include/c++/15.2.0/bits/streambuf_iterator.h:
+
+C:/mingw64/include/c++/15.2.0/bits/stl_pair.h:
 
 C:/mingw64/include/c++/15.2.0/bits/hash_bytes.h:
 
-C:/mingw64/include/c++/15.2.0/bits/stl_pair.h:
+_deps/sfml-src/src/SFML/System/FileInputStream.cpp:
+
+C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vlbwintrin.h:
+
+C:/mingw64/include/c++/15.2.0/system_error:
+
+C:/mingw64/x86_64-w64-mingw32/include/fltwinerror.h:
+
+C:/mingw64/x86_64-w64-mingw32/include/excpt.h:
+
+_deps/sfml-src/src/SFML/System/Lock.cpp:
+
+C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512bf16vlintrin.h:
+
+C:/mingw64/include/c++/15.2.0/bits/ranges_base.h:
+
+C:/mingw64/include/c++/15.2.0/x86_64-w64-mingw32/bits/os_defines.h:
+
+C:/mingw64/include/c++/15.2.0/debug/assertions.h:
+
+C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/clzerointrin.h:
+
+C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2mediaintrin.h:
+
+C:/mingw64/include/c++/15.2.0/bits/stl_iterator_base_funcs.h:
+
+C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/tbmintrin.h:
+
+C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2bf16intrin.h:
 
 C:/mingw64/include/c++/15.2.0/bits/exception_defines.h:
 
@@ -3415,6 +3473,8 @@ C:/mingw64/include/c++/15.2.0/bits/locale_facets.tcc:
 C:/mingw64/include/c++/15.2.0/cstdio:
 
 C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h:
+
+C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h:
 
 C:/mingw64/include/c++/15.2.0/bits/uses_allocator_args.h:
 
@@ -3452,10 +3512,6 @@ C:/mingw64/include/c++/15.2.0/bits/ostream_insert.h:
 
 C:/mingw64/include/c++/15.2.0/bits/charconv.h:
 
-C:/mingw64/include/c++/15.2.0/bits/concept_check.h:
-
-C:/mingw64/x86_64-w64-mingw32/include/vadefs.h:
-
 C:/mingw64/include/c++/15.2.0/pstl/pstl_config.h:
 
 C:/mingw64/include/c++/15.2.0/bits/stl_algo.h:
@@ -3472,11 +3528,13 @@ C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/fxsrintrin.h:
 
 C:/mingw64/include/c++/15.2.0/stdexcept:
 
-C:/mingw64/x86_64-w64-mingw32/include/securityappcontainer.h:
+_deps/sfml-src/src/SFML/System/Win32/ClockImpl.cpp:
 
-C:/mingw64/include/c++/15.2.0/x86_64-w64-mingw32/bits/ctype_inline.h:
+C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/rdseedintrin.h:
 
-C:/mingw64/include/c++/15.2.0/bits/streambuf_iterator.h:
+C:/mingw64/include/c++/15.2.0/cwctype:
+
+C:/mingw64/include/c++/15.2.0/bits/basic_ios.h:
 
 C:/mingw64/include/c++/15.2.0/bits/ostream.h:
 
@@ -3484,19 +3542,33 @@ C:/mingw64/include/c++/15.2.0/bits/move.h:
 
 _deps/sfml-src/include/SFML/System/Clock.hpp:
 
+C:/mingw64/include/c++/15.2.0/x86_64-w64-mingw32/bits/gthr-default.h:
+
+C:/mingw64/include/c++/15.2.0/bits/allocator.h:
+
 _deps/sfml-src/include/SFML/System/Export.hpp:
+
+C:/mingw64/include/c++/15.2.0/bits/basic_string.tcc:
+
+C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/prfchwintrin.h:
+
+C:/mingw64/x86_64-w64-mingw32/include/corecrt_stdio_config.h:
 
 _deps/sfml-src/src/SFML/System/Err.cpp:
 
 C:/mingw64/include/c++/15.2.0/bits/basic_ios.tcc:
 
-C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/fma4intrin.h:
-
 C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vpopcntdqvlintrin.h:
+
+C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/fma4intrin.h:
 
 C:/mingw64/include/c++/15.2.0/backward/binders.h:
 
 C:/mingw64/include/c++/15.2.0/bits/basic_string.h:
+
+C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h:
+
+C:/mingw64/include/c++/15.2.0/bits/ios_base.h:
 
 C:/mingw64/x86_64-w64-mingw32/include/imm.h:
 
@@ -3504,19 +3576,15 @@ C:/mingw64/x86_64-w64-mingw32/include/_bsd_types.h:
 
 C:/mingw64/include/c++/15.2.0/bits/memory_resource.h:
 
-C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h:
-
-C:/mingw64/include/c++/15.2.0/bits/ios_base.h:
-
 C:/mingw64/include/c++/15.2.0/cstdlib:
 
 C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/syslimits.h:
 
 C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/amxmovrsintrin.h:
 
-C:/mingw64/include/c++/15.2.0/bits/uses_allocator.h:
+C:/mingw64/include/c++/15.2.0/numbers:
 
-C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512bitalgintrin.h:
+C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/movdirintrin.h:
 
 C:/mingw64/x86_64-w64-mingw32/include/jobapi.h:
 
@@ -3536,15 +3604,17 @@ C:/mingw64/include/c++/15.2.0/x86_64-w64-mingw32/bits/error_constants.h:
 
 C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/pconfigintrin.h:
 
+_deps/sfml-src/include/SFML/System/MemoryInputStream.hpp:
+
 _deps/sfml-src/src/SFML/System/Win32/ClockImpl.hpp:
 
-_deps/sfml-src/include/SFML/System/MemoryInputStream.hpp:
+C:/mingw64/include/c++/15.2.0/bits/concept_check.h:
+
+C:/mingw64/x86_64-w64-mingw32/include/vadefs.h:
 
 C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/sha512intrin.h:
 
 C:/mingw64/include/c++/15.2.0/bits/range_access.h:
-
-C:/mingw64/include/c++/15.2.0/bits/exception.h:
 
 _deps/sfml-src/src/SFML/System/Win32/ThreadImpl.hpp:
 
@@ -3558,15 +3628,7 @@ C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/vpclmulqdqintrin.h:
 
 C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2minmaxintrin.h:
 
-C:/mingw64/include/c++/15.2.0/debug/assertions.h:
-
-C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/clzerointrin.h:
-
-C:/mingw64/include/c++/15.2.0/x86_64-w64-mingw32/bits/os_defines.h:
-
-C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2mediaintrin.h:
-
-C:/mingw64/include/c++/15.2.0/bits/stl_iterator_base_funcs.h:
+C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h:
 
 C:/mingw64/include/c++/15.2.0/bits/exception_ptr.h:
 
@@ -3580,9 +3642,9 @@ C:/mingw64/include/c++/15.2.0/bits/stl_heap.h:
 
 C:/mingw64/include/c++/15.2.0/bits/localefwd.h:
 
-C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h:
+C:/mingw64/include/c++/15.2.0/bits/codecvt.h:
 
-C:/mingw64/x86_64-w64-mingw32/include/errno.h:
+C:/mingw64/include/c++/15.2.0/bits/max_size_type.h:
 
 C:/mingw64/include/c++/15.2.0/x86_64-w64-mingw32/bits/ctype_base.h:
 
@@ -3600,29 +3662,43 @@ C:/mingw64/x86_64-w64-mingw32/include/basetsd.h:
 
 C:/mingw64/include/c++/15.2.0/bits/stl_function.h:
 
+C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512bitalgintrin.h:
+
+C:/mingw64/include/c++/15.2.0/bits/uses_allocator.h:
+
+C:/mingw64/include/c++/15.2.0/bits/exception.h:
+
+C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h:
+
+C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/uintrintrin.h:
+
+C:/mingw64/include/c++/15.2.0/bits/ranges_util.h:
+
 C:/mingw64/include/c++/15.2.0/bits/stl_construct.h:
 
 _deps/sfml-src/src/SFML/System/Mutex.cpp:
 
 C:/mingw64/include/c++/15.2.0/ext/type_traits.h:
 
-C:/mingw64/include/c++/15.2.0/bits/allocator.h:
+C:/mingw64/x86_64-w64-mingw32/include/corecrt_wctype.h:
 
-C:/mingw64/include/c++/15.2.0/x86_64-w64-mingw32/bits/gthr-default.h:
+C:/mingw64/include/c++/15.2.0/bits/uniform_int_dist.h:
 
-_deps/sfml-src/src/SFML/System/FileInputStream.cpp:
+C:/mingw64/x86_64-w64-mingw32/include/winbase.h:
 
-C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vlbwintrin.h:
+C:/mingw64/x86_64-w64-mingw32/include/reason.h:
 
-C:/mingw64/include/c++/15.2.0/system_error:
+C:/mingw64/x86_64-w64-mingw32/include/corecrt_wstdlib.h:
 
-C:/mingw64/x86_64-w64-mingw32/include/fltwinerror.h:
+C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h:
 
-C:/mingw64/x86_64-w64-mingw32/include/excpt.h:
+C:/mingw64/x86_64-w64-mingw32/include/errno.h:
 
-_deps/sfml-src/src/SFML/System/Lock.cpp:
+C:/mingw64/x86_64-w64-mingw32/include/winsmcrd.h:
 
-C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512bf16vlintrin.h:
+C:/mingw64/x86_64-w64-mingw32/include/mmeapi.h:
+
+C:/mingw64/x86_64-w64-mingw32/include/limits.h:
 
 C:/mingw64/x86_64-w64-mingw32/include/locale.h:
 
@@ -3772,6 +3848,8 @@ C:/mingw64/x86_64-w64-mingw32/include/winnls.h:
 
 C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avxvnniint16intrin.h:
 
+C:/mingw64/include/c++/15.2.0/compare:
+
 C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2-512satcvtintrin.h:
 
 C:/mingw64/x86_64-w64-mingw32/include/unknwnbase.h:
@@ -3898,38 +3976,8 @@ C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512bitalgvlintrin.h:
 
 C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/mmintrin.h:
 
-C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/movdirintrin.h:
-
 C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/movrsintrin.h:
 
 C:/mingw64/include/c++/15.2.0/bits/new_allocator.h:
 
 C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/mwaitintrin.h:
-
-C:/mingw64/x86_64-w64-mingw32/include/namedpipeapi.h:
-
-C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/pmmintrin.h:
-
-_deps/sfml-src/include/SFML/Config.hpp:
-
-C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/popcntintrin.h:
-
-C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/prfchiintrin.h:
-
-C:/mingw64/x86_64-w64-mingw32/include/corecrt_stdio_config.h:
-
-C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/prfchwintrin.h:
-
-C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/raointintrin.h:
-
-_deps/sfml-src/src/SFML/System/Win32/ClockImpl.cpp:
-
-C:/mingw64/include/c++/15.2.0/cwctype:
-
-C:/mingw64/include/c++/15.2.0/bits/basic_ios.h:
-
-C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/rdseedintrin.h:
-
-C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/wbnoinvdintrin.h:
-
-C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/rtmintrin.h:

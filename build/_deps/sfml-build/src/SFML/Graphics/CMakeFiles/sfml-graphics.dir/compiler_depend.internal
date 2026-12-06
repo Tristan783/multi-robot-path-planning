@@ -40,6 +40,8 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/CircleShape.cpp.
  C:/mingw64/include/c++/15.2.0/bits/functional_hash.h
  C:/mingw64/include/c++/15.2.0/bits/hash_bytes.h
  C:/mingw64/include/c++/15.2.0/bits/invoke.h
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/memory_resource.h
  C:/mingw64/include/c++/15.2.0/bits/memoryfwd.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
@@ -47,6 +49,11 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/CircleShape.cpp.
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
  C:/mingw64/include/c++/15.2.0/bits/range_access.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/refwrap.h
  C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h
  C:/mingw64/include/c++/15.2.0/bits/specfun.h
@@ -71,6 +78,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/CircleShape.cpp.
  C:/mingw64/include/c++/15.2.0/bits/vector.tcc
  C:/mingw64/include/c++/15.2.0/bits/version.h
  C:/mingw64/include/c++/15.2.0/cmath
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstddef
  C:/mingw64/include/c++/15.2.0/cstdlib
@@ -82,6 +90,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/CircleShape.cpp.
  C:/mingw64/include/c++/15.2.0/initializer_list
  C:/mingw64/include/c++/15.2.0/limits
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/pstl_config.h
@@ -138,9 +147,17 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Color.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/exception.h
  C:/mingw64/include/c++/15.2.0/bits/exception_defines.h
  C:/mingw64/include/c++/15.2.0/bits/functexcept.h
+ C:/mingw64/include/c++/15.2.0/bits/invoke.h
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/std_abs.h
  C:/mingw64/include/c++/15.2.0/bits/stl_algo.h
  C:/mingw64/include/c++/15.2.0/bits/stl_algobase.h
@@ -154,6 +171,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Color.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/uniform_int_dist.h
  C:/mingw64/include/c++/15.2.0/bits/utility.h
  C:/mingw64/include/c++/15.2.0/bits/version.h
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstdlib
  C:/mingw64/include/c++/15.2.0/debug/assertions.h
@@ -162,6 +180,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Color.cpp.obj
  C:/mingw64/include/c++/15.2.0/ext/type_traits.h
  C:/mingw64/include/c++/15.2.0/initializer_list
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/pstl_config.h
@@ -220,6 +239,8 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/ConvexShape.cpp.
  C:/mingw64/include/c++/15.2.0/bits/functional_hash.h
  C:/mingw64/include/c++/15.2.0/bits/hash_bytes.h
  C:/mingw64/include/c++/15.2.0/bits/invoke.h
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/memory_resource.h
  C:/mingw64/include/c++/15.2.0/bits/memoryfwd.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
@@ -227,6 +248,11 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/ConvexShape.cpp.
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
  C:/mingw64/include/c++/15.2.0/bits/range_access.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/refwrap.h
  C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h
  C:/mingw64/include/c++/15.2.0/bits/std_abs.h
@@ -249,6 +275,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/ConvexShape.cpp.
  C:/mingw64/include/c++/15.2.0/bits/utility.h
  C:/mingw64/include/c++/15.2.0/bits/vector.tcc
  C:/mingw64/include/c++/15.2.0/bits/version.h
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstddef
  C:/mingw64/include/c++/15.2.0/cstdlib
@@ -259,6 +286,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/ConvexShape.cpp.
  C:/mingw64/include/c++/15.2.0/ext/type_traits.h
  C:/mingw64/include/c++/15.2.0/initializer_list
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/pstl_config.h
@@ -352,11 +380,13 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Font.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/hash_bytes.h
  C:/mingw64/include/c++/15.2.0/bits/invoke.h
  C:/mingw64/include/c++/15.2.0/bits/ios_base.h
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.tcc
  C:/mingw64/include/c++/15.2.0/bits/locale_facets.h
  C:/mingw64/include/c++/15.2.0/bits/locale_facets.tcc
  C:/mingw64/include/c++/15.2.0/bits/localefwd.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/memory_resource.h
  C:/mingw64/include/c++/15.2.0/bits/memoryfwd.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
@@ -370,6 +400,11 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Font.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
  C:/mingw64/include/c++/15.2.0/bits/range_access.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/refwrap.h
  C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h
  C:/mingw64/include/c++/15.2.0/bits/specfun.h
@@ -404,6 +439,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Font.cpp.obj
  C:/mingw64/include/c++/15.2.0/cerrno
  C:/mingw64/include/c++/15.2.0/clocale
  C:/mingw64/include/c++/15.2.0/cmath
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstddef
  C:/mingw64/include/c++/15.2.0/cstdio
@@ -426,6 +462,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Font.cpp.obj
  C:/mingw64/include/c++/15.2.0/limits
  C:/mingw64/include/c++/15.2.0/map
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/ostream
  C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h
@@ -547,11 +584,13 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/GLCheck.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/hash_bytes.h
  C:/mingw64/include/c++/15.2.0/bits/invoke.h
  C:/mingw64/include/c++/15.2.0/bits/ios_base.h
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.tcc
  C:/mingw64/include/c++/15.2.0/bits/locale_facets.h
  C:/mingw64/include/c++/15.2.0/bits/locale_facets.tcc
  C:/mingw64/include/c++/15.2.0/bits/localefwd.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/memory_resource.h
  C:/mingw64/include/c++/15.2.0/bits/memoryfwd.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
@@ -564,6 +603,9 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/GLCheck.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
  C:/mingw64/include/c++/15.2.0/bits/range_access.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/refwrap.h
  C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h
  C:/mingw64/include/c++/15.2.0/bits/std_abs.h
@@ -585,6 +627,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/GLCheck.cpp.obj
  C:/mingw64/include/c++/15.2.0/cctype
  C:/mingw64/include/c++/15.2.0/cerrno
  C:/mingw64/include/c++/15.2.0/clocale
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstddef
  C:/mingw64/include/c++/15.2.0/cstdio
@@ -603,6 +646,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/GLCheck.cpp.obj
  C:/mingw64/include/c++/15.2.0/ios
  C:/mingw64/include/c++/15.2.0/iosfwd
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/ostream
  C:/mingw64/include/c++/15.2.0/pstl/pstl_config.h
  C:/mingw64/include/c++/15.2.0/stdexcept
@@ -706,11 +750,13 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/GLExtensions.cpp
  C:/mingw64/include/c++/15.2.0/bits/hash_bytes.h
  C:/mingw64/include/c++/15.2.0/bits/invoke.h
  C:/mingw64/include/c++/15.2.0/bits/ios_base.h
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.tcc
  C:/mingw64/include/c++/15.2.0/bits/locale_facets.h
  C:/mingw64/include/c++/15.2.0/bits/locale_facets.tcc
  C:/mingw64/include/c++/15.2.0/bits/localefwd.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/memory_resource.h
  C:/mingw64/include/c++/15.2.0/bits/memoryfwd.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
@@ -723,6 +769,9 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/GLExtensions.cpp
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
  C:/mingw64/include/c++/15.2.0/bits/range_access.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/refwrap.h
  C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h
  C:/mingw64/include/c++/15.2.0/bits/std_abs.h
@@ -744,6 +793,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/GLExtensions.cpp
  C:/mingw64/include/c++/15.2.0/cctype
  C:/mingw64/include/c++/15.2.0/cerrno
  C:/mingw64/include/c++/15.2.0/clocale
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstddef
  C:/mingw64/include/c++/15.2.0/cstdio
@@ -762,6 +812,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/GLExtensions.cpp
  C:/mingw64/include/c++/15.2.0/ios
  C:/mingw64/include/c++/15.2.0/iosfwd
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/ostream
  C:/mingw64/include/c++/15.2.0/pstl/pstl_config.h
  C:/mingw64/include/c++/15.2.0/stdexcept
@@ -855,9 +906,17 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Glsl.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/exception.h
  C:/mingw64/include/c++/15.2.0/bits/exception_defines.h
  C:/mingw64/include/c++/15.2.0/bits/functexcept.h
+ C:/mingw64/include/c++/15.2.0/bits/invoke.h
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/std_abs.h
  C:/mingw64/include/c++/15.2.0/bits/stl_algo.h
  C:/mingw64/include/c++/15.2.0/bits/stl_algobase.h
@@ -871,6 +930,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Glsl.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/uniform_int_dist.h
  C:/mingw64/include/c++/15.2.0/bits/utility.h
  C:/mingw64/include/c++/15.2.0/bits/version.h
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstdlib
  C:/mingw64/include/c++/15.2.0/debug/assertions.h
@@ -879,6 +939,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Glsl.cpp.obj
  C:/mingw64/include/c++/15.2.0/ext/type_traits.h
  C:/mingw64/include/c++/15.2.0/initializer_list
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/pstl_config.h
@@ -942,11 +1003,13 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Image.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/hash_bytes.h
  C:/mingw64/include/c++/15.2.0/bits/invoke.h
  C:/mingw64/include/c++/15.2.0/bits/ios_base.h
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.tcc
  C:/mingw64/include/c++/15.2.0/bits/locale_facets.h
  C:/mingw64/include/c++/15.2.0/bits/locale_facets.tcc
  C:/mingw64/include/c++/15.2.0/bits/localefwd.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/memory_resource.h
  C:/mingw64/include/c++/15.2.0/bits/memoryfwd.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
@@ -959,6 +1022,11 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Image.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
  C:/mingw64/include/c++/15.2.0/bits/range_access.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/refwrap.h
  C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h
  C:/mingw64/include/c++/15.2.0/bits/std_abs.h
@@ -988,6 +1056,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Image.cpp.obj
  C:/mingw64/include/c++/15.2.0/cctype
  C:/mingw64/include/c++/15.2.0/cerrno
  C:/mingw64/include/c++/15.2.0/clocale
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstddef
  C:/mingw64/include/c++/15.2.0/cstdio
@@ -1007,6 +1076,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Image.cpp.obj
  C:/mingw64/include/c++/15.2.0/ios
  C:/mingw64/include/c++/15.2.0/iosfwd
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/ostream
  C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h
@@ -1113,11 +1183,13 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/ImageLoader.cpp.
  C:/mingw64/include/c++/15.2.0/bits/hash_bytes.h
  C:/mingw64/include/c++/15.2.0/bits/invoke.h
  C:/mingw64/include/c++/15.2.0/bits/ios_base.h
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.tcc
  C:/mingw64/include/c++/15.2.0/bits/locale_facets.h
  C:/mingw64/include/c++/15.2.0/bits/locale_facets.tcc
  C:/mingw64/include/c++/15.2.0/bits/localefwd.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/memory_resource.h
  C:/mingw64/include/c++/15.2.0/bits/memoryfwd.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
@@ -1130,6 +1202,9 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/ImageLoader.cpp.
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
  C:/mingw64/include/c++/15.2.0/bits/range_access.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/refwrap.h
  C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h
  C:/mingw64/include/c++/15.2.0/bits/specfun.h
@@ -1158,6 +1233,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/ImageLoader.cpp.
  C:/mingw64/include/c++/15.2.0/cerrno
  C:/mingw64/include/c++/15.2.0/clocale
  C:/mingw64/include/c++/15.2.0/cmath
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstddef
  C:/mingw64/include/c++/15.2.0/cstdio
@@ -1179,6 +1255,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/ImageLoader.cpp.
  C:/mingw64/include/c++/15.2.0/limits
  C:/mingw64/include/c++/15.2.0/math.h
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/ostream
  C:/mingw64/include/c++/15.2.0/pstl/pstl_config.h
  C:/mingw64/include/c++/15.2.0/stdexcept
@@ -1304,6 +1381,8 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RectangleShape.c
  C:/mingw64/include/c++/15.2.0/bits/functional_hash.h
  C:/mingw64/include/c++/15.2.0/bits/hash_bytes.h
  C:/mingw64/include/c++/15.2.0/bits/invoke.h
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/memory_resource.h
  C:/mingw64/include/c++/15.2.0/bits/memoryfwd.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
@@ -1311,6 +1390,11 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RectangleShape.c
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
  C:/mingw64/include/c++/15.2.0/bits/range_access.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/refwrap.h
  C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h
  C:/mingw64/include/c++/15.2.0/bits/specfun.h
@@ -1335,6 +1419,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RectangleShape.c
  C:/mingw64/include/c++/15.2.0/bits/vector.tcc
  C:/mingw64/include/c++/15.2.0/bits/version.h
  C:/mingw64/include/c++/15.2.0/cmath
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstddef
  C:/mingw64/include/c++/15.2.0/cstdlib
@@ -1346,6 +1431,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RectangleShape.c
  C:/mingw64/include/c++/15.2.0/initializer_list
  C:/mingw64/include/c++/15.2.0/limits
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/pstl_config.h
@@ -1408,9 +1494,17 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderStates.cpp
  C:/mingw64/include/c++/15.2.0/bits/exception.h
  C:/mingw64/include/c++/15.2.0/bits/exception_defines.h
  C:/mingw64/include/c++/15.2.0/bits/functexcept.h
+ C:/mingw64/include/c++/15.2.0/bits/invoke.h
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/std_abs.h
  C:/mingw64/include/c++/15.2.0/bits/stl_algo.h
  C:/mingw64/include/c++/15.2.0/bits/stl_algobase.h
@@ -1424,6 +1518,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderStates.cpp
  C:/mingw64/include/c++/15.2.0/bits/uniform_int_dist.h
  C:/mingw64/include/c++/15.2.0/bits/utility.h
  C:/mingw64/include/c++/15.2.0/bits/version.h
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstddef
  C:/mingw64/include/c++/15.2.0/cstdlib
@@ -1433,6 +1528,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderStates.cpp
  C:/mingw64/include/c++/15.2.0/ext/type_traits.h
  C:/mingw64/include/c++/15.2.0/initializer_list
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/pstl_config.h
@@ -1524,11 +1620,13 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTarget.cpp
  C:/mingw64/include/c++/15.2.0/bits/invoke.h
  C:/mingw64/include/c++/15.2.0/bits/ios_base.h
  C:/mingw64/include/c++/15.2.0/bits/istream.tcc
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.tcc
  C:/mingw64/include/c++/15.2.0/bits/locale_facets.h
  C:/mingw64/include/c++/15.2.0/bits/locale_facets.tcc
  C:/mingw64/include/c++/15.2.0/bits/localefwd.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/memory_resource.h
  C:/mingw64/include/c++/15.2.0/bits/memoryfwd.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
@@ -1542,6 +1640,11 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTarget.cpp
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
  C:/mingw64/include/c++/15.2.0/bits/range_access.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/refwrap.h
  C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h
  C:/mingw64/include/c++/15.2.0/bits/std_abs.h
@@ -1575,6 +1678,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTarget.cpp
  C:/mingw64/include/c++/15.2.0/cctype
  C:/mingw64/include/c++/15.2.0/cerrno
  C:/mingw64/include/c++/15.2.0/clocale
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstddef
  C:/mingw64/include/c++/15.2.0/cstdio
@@ -1597,6 +1701,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTarget.cpp
  C:/mingw64/include/c++/15.2.0/istream
  C:/mingw64/include/c++/15.2.0/map
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/ostream
  C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h
@@ -1724,11 +1829,13 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTexture.cp
  C:/mingw64/include/c++/15.2.0/bits/hash_bytes.h
  C:/mingw64/include/c++/15.2.0/bits/invoke.h
  C:/mingw64/include/c++/15.2.0/bits/ios_base.h
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.tcc
  C:/mingw64/include/c++/15.2.0/bits/locale_facets.h
  C:/mingw64/include/c++/15.2.0/bits/locale_facets.tcc
  C:/mingw64/include/c++/15.2.0/bits/localefwd.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/memory_resource.h
  C:/mingw64/include/c++/15.2.0/bits/memoryfwd.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
@@ -1742,6 +1849,11 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTexture.cp
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
  C:/mingw64/include/c++/15.2.0/bits/range_access.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/refwrap.h
  C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h
  C:/mingw64/include/c++/15.2.0/bits/std_abs.h
@@ -1774,6 +1886,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTexture.cp
  C:/mingw64/include/c++/15.2.0/cctype
  C:/mingw64/include/c++/15.2.0/cerrno
  C:/mingw64/include/c++/15.2.0/clocale
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstddef
  C:/mingw64/include/c++/15.2.0/cstdio
@@ -1794,6 +1907,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTexture.cp
  C:/mingw64/include/c++/15.2.0/iosfwd
  C:/mingw64/include/c++/15.2.0/map
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/ostream
  C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h
@@ -1948,11 +2062,13 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTextureImp
  C:/mingw64/include/c++/15.2.0/bits/hash_bytes.h
  C:/mingw64/include/c++/15.2.0/bits/invoke.h
  C:/mingw64/include/c++/15.2.0/bits/ios_base.h
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.tcc
  C:/mingw64/include/c++/15.2.0/bits/locale_facets.h
  C:/mingw64/include/c++/15.2.0/bits/locale_facets.tcc
  C:/mingw64/include/c++/15.2.0/bits/localefwd.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/memory_resource.h
  C:/mingw64/include/c++/15.2.0/bits/memoryfwd.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
@@ -1966,6 +2082,11 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTextureImp
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
  C:/mingw64/include/c++/15.2.0/bits/range_access.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/refwrap.h
  C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h
  C:/mingw64/include/c++/15.2.0/bits/std_abs.h
@@ -2001,6 +2122,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTextureImp
  C:/mingw64/include/c++/15.2.0/cctype
  C:/mingw64/include/c++/15.2.0/cerrno
  C:/mingw64/include/c++/15.2.0/clocale
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstddef
  C:/mingw64/include/c++/15.2.0/cstdio
@@ -2021,6 +2143,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTextureImp
  C:/mingw64/include/c++/15.2.0/iosfwd
  C:/mingw64/include/c++/15.2.0/map
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/ostream
  C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h
@@ -2162,6 +2285,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderWindow.cpp
  C:/mingw64/include/c++/15.2.0/bits/hash_bytes.h
  C:/mingw64/include/c++/15.2.0/bits/invoke.h
  C:/mingw64/include/c++/15.2.0/bits/ios_base.h
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.tcc
  C:/mingw64/include/c++/15.2.0/bits/locale_conv.h
@@ -2170,6 +2294,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderWindow.cpp
  C:/mingw64/include/c++/15.2.0/bits/locale_facets_nonio.h
  C:/mingw64/include/c++/15.2.0/bits/locale_facets_nonio.tcc
  C:/mingw64/include/c++/15.2.0/bits/localefwd.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/memory_resource.h
  C:/mingw64/include/c++/15.2.0/bits/memoryfwd.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
@@ -2181,6 +2306,11 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderWindow.cpp
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
  C:/mingw64/include/c++/15.2.0/bits/range_access.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/refwrap.h
  C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h
  C:/mingw64/include/c++/15.2.0/bits/std_abs.h
@@ -2214,6 +2344,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderWindow.cpp
  C:/mingw64/include/c++/15.2.0/cctype
  C:/mingw64/include/c++/15.2.0/cerrno
  C:/mingw64/include/c++/15.2.0/clocale
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstddef
  C:/mingw64/include/c++/15.2.0/cstdio
@@ -2236,6 +2367,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderWindow.cpp
  C:/mingw64/include/c++/15.2.0/locale
  C:/mingw64/include/c++/15.2.0/map
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/pstl_config.h
@@ -2367,11 +2499,13 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Shader.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/invoke.h
  C:/mingw64/include/c++/15.2.0/bits/ios_base.h
  C:/mingw64/include/c++/15.2.0/bits/istream.tcc
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.tcc
  C:/mingw64/include/c++/15.2.0/bits/locale_facets.h
  C:/mingw64/include/c++/15.2.0/bits/locale_facets.tcc
  C:/mingw64/include/c++/15.2.0/bits/localefwd.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/memory_resource.h
  C:/mingw64/include/c++/15.2.0/bits/memoryfwd.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
@@ -2385,6 +2519,11 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Shader.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
  C:/mingw64/include/c++/15.2.0/bits/range_access.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/refwrap.h
  C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h
  C:/mingw64/include/c++/15.2.0/bits/std_abs.h
@@ -2417,6 +2556,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Shader.cpp.obj
  C:/mingw64/include/c++/15.2.0/cctype
  C:/mingw64/include/c++/15.2.0/cerrno
  C:/mingw64/include/c++/15.2.0/clocale
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstddef
  C:/mingw64/include/c++/15.2.0/cstdio
@@ -2439,6 +2579,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Shader.cpp.obj
  C:/mingw64/include/c++/15.2.0/istream
  C:/mingw64/include/c++/15.2.0/map
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/ostream
  C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h
@@ -2558,7 +2699,9 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Shape.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/functional_hash.h
  C:/mingw64/include/c++/15.2.0/bits/hash_bytes.h
  C:/mingw64/include/c++/15.2.0/bits/invoke.h
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
  C:/mingw64/include/c++/15.2.0/bits/localefwd.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/memory_resource.h
  C:/mingw64/include/c++/15.2.0/bits/memoryfwd.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
@@ -2568,6 +2711,11 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Shape.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
  C:/mingw64/include/c++/15.2.0/bits/range_access.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/refwrap.h
  C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h
  C:/mingw64/include/c++/15.2.0/bits/specfun.h
@@ -2597,6 +2745,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Shape.cpp.obj
  C:/mingw64/include/c++/15.2.0/cerrno
  C:/mingw64/include/c++/15.2.0/clocale
  C:/mingw64/include/c++/15.2.0/cmath
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstddef
  C:/mingw64/include/c++/15.2.0/cstdio
@@ -2612,6 +2761,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Shape.cpp.obj
  C:/mingw64/include/c++/15.2.0/iosfwd
  C:/mingw64/include/c++/15.2.0/limits
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/pstl_config.h
@@ -2713,7 +2863,9 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Sprite.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/functional_hash.h
  C:/mingw64/include/c++/15.2.0/bits/hash_bytes.h
  C:/mingw64/include/c++/15.2.0/bits/invoke.h
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
  C:/mingw64/include/c++/15.2.0/bits/localefwd.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/memory_resource.h
  C:/mingw64/include/c++/15.2.0/bits/memoryfwd.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
@@ -2723,6 +2875,11 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Sprite.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
  C:/mingw64/include/c++/15.2.0/bits/range_access.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/refwrap.h
  C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h
  C:/mingw64/include/c++/15.2.0/bits/std_abs.h
@@ -2750,6 +2907,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Sprite.cpp.obj
  C:/mingw64/include/c++/15.2.0/cctype
  C:/mingw64/include/c++/15.2.0/cerrno
  C:/mingw64/include/c++/15.2.0/clocale
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstddef
  C:/mingw64/include/c++/15.2.0/cstdio
@@ -2764,6 +2922,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Sprite.cpp.obj
  C:/mingw64/include/c++/15.2.0/initializer_list
  C:/mingw64/include/c++/15.2.0/iosfwd
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/pstl_config.h
@@ -2864,6 +3023,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Text.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/hash_bytes.h
  C:/mingw64/include/c++/15.2.0/bits/invoke.h
  C:/mingw64/include/c++/15.2.0/bits/ios_base.h
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.tcc
  C:/mingw64/include/c++/15.2.0/bits/locale_conv.h
@@ -2872,6 +3032,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Text.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/locale_facets_nonio.h
  C:/mingw64/include/c++/15.2.0/bits/locale_facets_nonio.tcc
  C:/mingw64/include/c++/15.2.0/bits/localefwd.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/memory_resource.h
  C:/mingw64/include/c++/15.2.0/bits/memoryfwd.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
@@ -2883,6 +3044,11 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Text.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
  C:/mingw64/include/c++/15.2.0/bits/range_access.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/refwrap.h
  C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h
  C:/mingw64/include/c++/15.2.0/bits/specfun.h
@@ -2918,6 +3084,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Text.cpp.obj
  C:/mingw64/include/c++/15.2.0/cerrno
  C:/mingw64/include/c++/15.2.0/clocale
  C:/mingw64/include/c++/15.2.0/cmath
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstddef
  C:/mingw64/include/c++/15.2.0/cstdio
@@ -2941,6 +3108,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Text.cpp.obj
  C:/mingw64/include/c++/15.2.0/locale
  C:/mingw64/include/c++/15.2.0/map
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/pstl_config.h
@@ -3087,6 +3255,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Texture.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/hash_bytes.h
  C:/mingw64/include/c++/15.2.0/bits/invoke.h
  C:/mingw64/include/c++/15.2.0/bits/ios_base.h
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.tcc
  C:/mingw64/include/c++/15.2.0/bits/locale_conv.h
@@ -3095,6 +3264,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Texture.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/locale_facets_nonio.h
  C:/mingw64/include/c++/15.2.0/bits/locale_facets_nonio.tcc
  C:/mingw64/include/c++/15.2.0/bits/localefwd.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/memory_resource.h
  C:/mingw64/include/c++/15.2.0/bits/memoryfwd.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
@@ -3107,6 +3277,11 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Texture.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
  C:/mingw64/include/c++/15.2.0/bits/range_access.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/refwrap.h
  C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h
  C:/mingw64/include/c++/15.2.0/bits/std_abs.h
@@ -3139,6 +3314,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Texture.cpp.obj
  C:/mingw64/include/c++/15.2.0/cerrno
  C:/mingw64/include/c++/15.2.0/climits
  C:/mingw64/include/c++/15.2.0/clocale
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstddef
  C:/mingw64/include/c++/15.2.0/cstdio
@@ -3161,6 +3337,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Texture.cpp.obj
  C:/mingw64/include/c++/15.2.0/iterator
  C:/mingw64/include/c++/15.2.0/locale
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/ostream
  C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h
@@ -3274,9 +3451,17 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Transform.cpp.ob
  C:/mingw64/include/c++/15.2.0/bits/exception.h
  C:/mingw64/include/c++/15.2.0/bits/exception_defines.h
  C:/mingw64/include/c++/15.2.0/bits/functexcept.h
+ C:/mingw64/include/c++/15.2.0/bits/invoke.h
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h
  C:/mingw64/include/c++/15.2.0/bits/specfun.h
  C:/mingw64/include/c++/15.2.0/bits/std_abs.h
@@ -3293,6 +3478,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Transform.cpp.ob
  C:/mingw64/include/c++/15.2.0/bits/utility.h
  C:/mingw64/include/c++/15.2.0/bits/version.h
  C:/mingw64/include/c++/15.2.0/cmath
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstdlib
  C:/mingw64/include/c++/15.2.0/debug/assertions.h
@@ -3302,6 +3488,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Transform.cpp.ob
  C:/mingw64/include/c++/15.2.0/initializer_list
  C:/mingw64/include/c++/15.2.0/limits
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/pstl_config.h
@@ -3358,9 +3545,17 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Transformable.cp
  C:/mingw64/include/c++/15.2.0/bits/exception.h
  C:/mingw64/include/c++/15.2.0/bits/exception_defines.h
  C:/mingw64/include/c++/15.2.0/bits/functexcept.h
+ C:/mingw64/include/c++/15.2.0/bits/invoke.h
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h
  C:/mingw64/include/c++/15.2.0/bits/specfun.h
  C:/mingw64/include/c++/15.2.0/bits/std_abs.h
@@ -3377,6 +3572,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Transformable.cp
  C:/mingw64/include/c++/15.2.0/bits/utility.h
  C:/mingw64/include/c++/15.2.0/bits/version.h
  C:/mingw64/include/c++/15.2.0/cmath
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstdlib
  C:/mingw64/include/c++/15.2.0/debug/assertions.h
@@ -3386,6 +3582,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Transformable.cp
  C:/mingw64/include/c++/15.2.0/initializer_list
  C:/mingw64/include/c++/15.2.0/limits
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/pstl_config.h
@@ -3467,6 +3664,8 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/VertexArray.cpp.
  C:/mingw64/include/c++/15.2.0/bits/functional_hash.h
  C:/mingw64/include/c++/15.2.0/bits/hash_bytes.h
  C:/mingw64/include/c++/15.2.0/bits/invoke.h
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/memory_resource.h
  C:/mingw64/include/c++/15.2.0/bits/memoryfwd.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
@@ -3474,6 +3673,11 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/VertexArray.cpp.
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
  C:/mingw64/include/c++/15.2.0/bits/range_access.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/refwrap.h
  C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h
  C:/mingw64/include/c++/15.2.0/bits/std_abs.h
@@ -3496,6 +3700,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/VertexArray.cpp.
  C:/mingw64/include/c++/15.2.0/bits/utility.h
  C:/mingw64/include/c++/15.2.0/bits/vector.tcc
  C:/mingw64/include/c++/15.2.0/bits/version.h
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstddef
  C:/mingw64/include/c++/15.2.0/cstdlib
@@ -3506,6 +3711,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/VertexArray.cpp.
  C:/mingw64/include/c++/15.2.0/ext/type_traits.h
  C:/mingw64/include/c++/15.2.0/initializer_list
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/pstl_config.h
@@ -3588,11 +3794,13 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/VertexBuffer.cpp
  C:/mingw64/include/c++/15.2.0/bits/hash_bytes.h
  C:/mingw64/include/c++/15.2.0/bits/invoke.h
  C:/mingw64/include/c++/15.2.0/bits/ios_base.h
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.h
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.tcc
  C:/mingw64/include/c++/15.2.0/bits/locale_facets.h
  C:/mingw64/include/c++/15.2.0/bits/locale_facets.tcc
  C:/mingw64/include/c++/15.2.0/bits/localefwd.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/memory_resource.h
  C:/mingw64/include/c++/15.2.0/bits/memoryfwd.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
@@ -3605,6 +3813,11 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/VertexBuffer.cpp
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
  C:/mingw64/include/c++/15.2.0/bits/range_access.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/refwrap.h
  C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h
  C:/mingw64/include/c++/15.2.0/bits/std_abs.h
@@ -3630,6 +3843,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/VertexBuffer.cpp
  C:/mingw64/include/c++/15.2.0/cctype
  C:/mingw64/include/c++/15.2.0/cerrno
  C:/mingw64/include/c++/15.2.0/clocale
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstddef
  C:/mingw64/include/c++/15.2.0/cstdio
@@ -3649,6 +3863,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/VertexBuffer.cpp
  C:/mingw64/include/c++/15.2.0/ios
  C:/mingw64/include/c++/15.2.0/iosfwd
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/ostream
  C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h
@@ -3740,9 +3955,17 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/View.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/exception.h
  C:/mingw64/include/c++/15.2.0/bits/exception_defines.h
  C:/mingw64/include/c++/15.2.0/bits/functexcept.h
+ C:/mingw64/include/c++/15.2.0/bits/invoke.h
+ C:/mingw64/include/c++/15.2.0/bits/iterator_concepts.h
+ C:/mingw64/include/c++/15.2.0/bits/max_size_type.h
  C:/mingw64/include/c++/15.2.0/bits/move.h
  C:/mingw64/include/c++/15.2.0/bits/predefined_ops.h
  C:/mingw64/include/c++/15.2.0/bits/ptr_traits.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_algobase.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_base.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_cmp.h
+ C:/mingw64/include/c++/15.2.0/bits/ranges_util.h
  C:/mingw64/include/c++/15.2.0/bits/requires_hosted.h
  C:/mingw64/include/c++/15.2.0/bits/specfun.h
  C:/mingw64/include/c++/15.2.0/bits/std_abs.h
@@ -3759,6 +3982,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/View.cpp.obj
  C:/mingw64/include/c++/15.2.0/bits/utility.h
  C:/mingw64/include/c++/15.2.0/bits/version.h
  C:/mingw64/include/c++/15.2.0/cmath
+ C:/mingw64/include/c++/15.2.0/compare
  C:/mingw64/include/c++/15.2.0/concepts
  C:/mingw64/include/c++/15.2.0/cstdlib
  C:/mingw64/include/c++/15.2.0/debug/assertions.h
@@ -3768,6 +3992,7 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/View.cpp.obj
  C:/mingw64/include/c++/15.2.0/initializer_list
  C:/mingw64/include/c++/15.2.0/limits
  C:/mingw64/include/c++/15.2.0/new
+ C:/mingw64/include/c++/15.2.0/numbers
  C:/mingw64/include/c++/15.2.0/pstl/execution_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h
  C:/mingw64/include/c++/15.2.0/pstl/pstl_config.h

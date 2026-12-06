@@ -6,5 +6,5 @@ CXX_DEFINES = -DSFML_STATIC
 
 CXX_INCLUDES = @CMakeFiles/mapf.dir/includes_CXX.rsp
 
-CXX_FLAGS = -g -std=gnu++17 -Wall -Wextra
+CXX_FLAGS = -g -std=c++20 -Wall -Wextra
 

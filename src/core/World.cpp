@@ -3,7 +3,7 @@
 namespace mapf {
 
 bool World::addRobot(Cell c) {
-    // TODO : refuser si c est bloquée ou occupée par un autre robot.
+    // DONE : refuser si c est bloquée ou occupée par un autre robot.
     //        Sinon créer un Robot avec id = robots_.size(), start = pos = c.
     if (grid_.isBlocked(c)) return false;
     if (robotAt(c).has_value()) return false;
@@ -13,7 +13,7 @@ bool World::addRobot(Cell c) {
 }
 
 bool World::addGoal(Cell c, RobotId owner) {
-    // TODO : refuser si c bloquée ou déjà un objectif. Vérifier que owner existe
+    // DONE : refuser si c bloquée ou déjà un objectif. Vérifier que owner existe
     //        (ou vaut ANY_ROBOT). Ajouter le Goal.
     if (grid_.isBlocked(c)) return false;
     if (goalAt(c).has_value()) return false;
@@ -33,7 +33,7 @@ bool World::addGoal(Cell c, RobotId owner) {
 }
 
 void World::removeAt(Cell c) {
-    // TODO : supprimer robot et/ou objectif présent sur c.
+    // DONE : supprimer robot et/ou objectif présent sur c.
     //        Attention : si tu supprimes un robot, les ids changent -> à réfléchir
     //        (renuméroter ? ou ids stables ?). Les objectifs dédiés pointent dessus.
     if (robotAt(c).has_value()) {
@@ -51,7 +51,7 @@ void World::removeAt(Cell c) {
 }
 
 void World::resetRobotsToStart() {
-    // TODO : pour chaque robot pos = start ; pour chaque goal done = false.
+    // DONE : pour chaque robot pos = start ; pour chaque goal done = false.
     for (Robot& robot : robots_) {
         robot.pos = robot.start;
     }
@@ -61,7 +61,7 @@ void World::resetRobotsToStart() {
 }
 
 std::optional<RobotId> World::robotAt(Cell c) const {
-    // TODO
+    // DONE
     for (const Robot& robot : robots_) {
         if (robot.pos == c) {
             return robot.id;

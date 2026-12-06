@@ -12,7 +12,7 @@ void InputHandler::handleEvent(const sf::Event& e) {
 
 void InputHandler::onMousePressed(const sf::Event::MouseButtonEvent& m) {
     Cell c = renderer_.pixelToCell({m.x, m.y});
-    // TODO : selon mode_ et m.button (Left / Right) :
+    // DONE : selon mode_ et m.button (Left / Right) :
     //   Wall -> world_.grid().setBlocked(c, left)
     //   Robot -> world_.addRobot(c) / removeAt(c)
     //   SharedGoal -> world_.addGoal(c, ANY_ROBOT)
