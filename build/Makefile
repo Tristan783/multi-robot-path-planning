@@ -246,6 +246,30 @@ sfml-graphics/fast:
 	$(MAKE) $(MAKESILENT) -f _deps\sfml-build\src\SFML\Graphics\CMakeFiles\sfml-graphics.dir\build.make _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/build
 .PHONY : sfml-graphics/fast
 
+src/core/DistanceCache.obj: src/core/DistanceCache.cpp.obj
+.PHONY : src/core/DistanceCache.obj
+
+# target to build an object file
+src/core/DistanceCache.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\mapf.dir\build.make CMakeFiles/mapf.dir/src/core/DistanceCache.cpp.obj
+.PHONY : src/core/DistanceCache.cpp.obj
+
+src/core/DistanceCache.i: src/core/DistanceCache.cpp.i
+.PHONY : src/core/DistanceCache.i
+
+# target to preprocess a source file
+src/core/DistanceCache.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\mapf.dir\build.make CMakeFiles/mapf.dir/src/core/DistanceCache.cpp.i
+.PHONY : src/core/DistanceCache.cpp.i
+
+src/core/DistanceCache.s: src/core/DistanceCache.cpp.s
+.PHONY : src/core/DistanceCache.s
+
+# target to generate assembly for a file
+src/core/DistanceCache.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\mapf.dir\build.make CMakeFiles/mapf.dir/src/core/DistanceCache.cpp.s
+.PHONY : src/core/DistanceCache.cpp.s
+
 src/core/Grid.obj: src/core/Grid.cpp.obj
 .PHONY : src/core/Grid.obj
 
@@ -529,6 +553,9 @@ help:
 	@echo ... sfml-main
 	@echo ... sfml-system
 	@echo ... sfml-window
+	@echo ... src/core/DistanceCache.obj
+	@echo ... src/core/DistanceCache.i
+	@echo ... src/core/DistanceCache.s
 	@echo ... src/core/Grid.obj
 	@echo ... src/core/Grid.i
 	@echo ... src/core/Grid.s

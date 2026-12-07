@@ -71,11 +71,26 @@ include CMakeFiles/mapf.dir/flags.make
 CMakeFiles/mapf.dir/codegen:
 .PHONY : CMakeFiles/mapf.dir/codegen
 
+CMakeFiles/mapf.dir/src/core/DistanceCache.cpp.obj: CMakeFiles/mapf.dir/flags.make
+CMakeFiles/mapf.dir/src/core/DistanceCache.cpp.obj: CMakeFiles/mapf.dir/includes_CXX.rsp
+CMakeFiles/mapf.dir/src/core/DistanceCache.cpp.obj: C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/core/DistanceCache.cpp
+CMakeFiles/mapf.dir/src/core/DistanceCache.cpp.obj: CMakeFiles/mapf.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/mapf.dir/src/core/DistanceCache.cpp.obj"
+	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/mapf.dir/src/core/DistanceCache.cpp.obj -MF CMakeFiles\mapf.dir\src\core\DistanceCache.cpp.obj.d -o CMakeFiles\mapf.dir\src\core\DistanceCache.cpp.obj -c C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\src\core\DistanceCache.cpp
+
+CMakeFiles/mapf.dir/src/core/DistanceCache.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/mapf.dir/src/core/DistanceCache.cpp.i"
+	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\src\core\DistanceCache.cpp > CMakeFiles\mapf.dir\src\core\DistanceCache.cpp.i
+
+CMakeFiles/mapf.dir/src/core/DistanceCache.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/mapf.dir/src/core/DistanceCache.cpp.s"
+	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\src\core\DistanceCache.cpp -o CMakeFiles\mapf.dir\src\core\DistanceCache.cpp.s
+
 CMakeFiles/mapf.dir/src/core/Grid.cpp.obj: CMakeFiles/mapf.dir/flags.make
 CMakeFiles/mapf.dir/src/core/Grid.cpp.obj: CMakeFiles/mapf.dir/includes_CXX.rsp
 CMakeFiles/mapf.dir/src/core/Grid.cpp.obj: C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/core/Grid.cpp
 CMakeFiles/mapf.dir/src/core/Grid.cpp.obj: CMakeFiles/mapf.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/mapf.dir/src/core/Grid.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/mapf.dir/src/core/Grid.cpp.obj"
 	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/mapf.dir/src/core/Grid.cpp.obj -MF CMakeFiles\mapf.dir\src\core\Grid.cpp.obj.d -o CMakeFiles\mapf.dir\src\core\Grid.cpp.obj -c C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\src\core\Grid.cpp
 
 CMakeFiles/mapf.dir/src/core/Grid.cpp.i: cmake_force
@@ -90,7 +105,7 @@ CMakeFiles/mapf.dir/src/core/World.cpp.obj: CMakeFiles/mapf.dir/flags.make
 CMakeFiles/mapf.dir/src/core/World.cpp.obj: CMakeFiles/mapf.dir/includes_CXX.rsp
 CMakeFiles/mapf.dir/src/core/World.cpp.obj: C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/core/World.cpp
 CMakeFiles/mapf.dir/src/core/World.cpp.obj: CMakeFiles/mapf.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/mapf.dir/src/core/World.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/mapf.dir/src/core/World.cpp.obj"
 	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/mapf.dir/src/core/World.cpp.obj -MF CMakeFiles\mapf.dir\src\core\World.cpp.obj.d -o CMakeFiles\mapf.dir\src\core\World.cpp.obj -c C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\src\core\World.cpp
 
 CMakeFiles/mapf.dir/src/core/World.cpp.i: cmake_force
@@ -105,7 +120,7 @@ CMakeFiles/mapf.dir/src/main.cpp.obj: CMakeFiles/mapf.dir/flags.make
 CMakeFiles/mapf.dir/src/main.cpp.obj: CMakeFiles/mapf.dir/includes_CXX.rsp
 CMakeFiles/mapf.dir/src/main.cpp.obj: C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/main.cpp
 CMakeFiles/mapf.dir/src/main.cpp.obj: CMakeFiles/mapf.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/mapf.dir/src/main.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/mapf.dir/src/main.cpp.obj"
 	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/mapf.dir/src/main.cpp.obj -MF CMakeFiles\mapf.dir\src\main.cpp.obj.d -o CMakeFiles\mapf.dir\src\main.cpp.obj -c C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\src\main.cpp
 
 CMakeFiles/mapf.dir/src/main.cpp.i: cmake_force
@@ -120,7 +135,7 @@ CMakeFiles/mapf.dir/src/planning/AStar.cpp.obj: CMakeFiles/mapf.dir/flags.make
 CMakeFiles/mapf.dir/src/planning/AStar.cpp.obj: CMakeFiles/mapf.dir/includes_CXX.rsp
 CMakeFiles/mapf.dir/src/planning/AStar.cpp.obj: C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/planning/AStar.cpp
 CMakeFiles/mapf.dir/src/planning/AStar.cpp.obj: CMakeFiles/mapf.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/mapf.dir/src/planning/AStar.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/mapf.dir/src/planning/AStar.cpp.obj"
 	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/mapf.dir/src/planning/AStar.cpp.obj -MF CMakeFiles\mapf.dir\src\planning\AStar.cpp.obj.d -o CMakeFiles\mapf.dir\src\planning\AStar.cpp.obj -c C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\src\planning\AStar.cpp
 
 CMakeFiles/mapf.dir/src/planning/AStar.cpp.i: cmake_force
@@ -135,7 +150,7 @@ CMakeFiles/mapf.dir/src/planning/GoalAssigner.cpp.obj: CMakeFiles/mapf.dir/flags
 CMakeFiles/mapf.dir/src/planning/GoalAssigner.cpp.obj: CMakeFiles/mapf.dir/includes_CXX.rsp
 CMakeFiles/mapf.dir/src/planning/GoalAssigner.cpp.obj: C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/planning/GoalAssigner.cpp
 CMakeFiles/mapf.dir/src/planning/GoalAssigner.cpp.obj: CMakeFiles/mapf.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/mapf.dir/src/planning/GoalAssigner.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/mapf.dir/src/planning/GoalAssigner.cpp.obj"
 	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/mapf.dir/src/planning/GoalAssigner.cpp.obj -MF CMakeFiles\mapf.dir\src\planning\GoalAssigner.cpp.obj.d -o CMakeFiles\mapf.dir\src\planning\GoalAssigner.cpp.obj -c C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\src\planning\GoalAssigner.cpp
 
 CMakeFiles/mapf.dir/src/planning/GoalAssigner.cpp.i: cmake_force
@@ -150,7 +165,7 @@ CMakeFiles/mapf.dir/src/planning/PrioritizedPlanner.cpp.obj: CMakeFiles/mapf.dir
 CMakeFiles/mapf.dir/src/planning/PrioritizedPlanner.cpp.obj: CMakeFiles/mapf.dir/includes_CXX.rsp
 CMakeFiles/mapf.dir/src/planning/PrioritizedPlanner.cpp.obj: C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/planning/PrioritizedPlanner.cpp
 CMakeFiles/mapf.dir/src/planning/PrioritizedPlanner.cpp.obj: CMakeFiles/mapf.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/mapf.dir/src/planning/PrioritizedPlanner.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/mapf.dir/src/planning/PrioritizedPlanner.cpp.obj"
 	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/mapf.dir/src/planning/PrioritizedPlanner.cpp.obj -MF CMakeFiles\mapf.dir\src\planning\PrioritizedPlanner.cpp.obj.d -o CMakeFiles\mapf.dir\src\planning\PrioritizedPlanner.cpp.obj -c C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\src\planning\PrioritizedPlanner.cpp
 
 CMakeFiles/mapf.dir/src/planning/PrioritizedPlanner.cpp.i: cmake_force
@@ -165,7 +180,7 @@ CMakeFiles/mapf.dir/src/planning/ReservationTable.cpp.obj: CMakeFiles/mapf.dir/f
 CMakeFiles/mapf.dir/src/planning/ReservationTable.cpp.obj: CMakeFiles/mapf.dir/includes_CXX.rsp
 CMakeFiles/mapf.dir/src/planning/ReservationTable.cpp.obj: C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/planning/ReservationTable.cpp
 CMakeFiles/mapf.dir/src/planning/ReservationTable.cpp.obj: CMakeFiles/mapf.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/mapf.dir/src/planning/ReservationTable.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/mapf.dir/src/planning/ReservationTable.cpp.obj"
 	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/mapf.dir/src/planning/ReservationTable.cpp.obj -MF CMakeFiles\mapf.dir\src\planning\ReservationTable.cpp.obj.d -o CMakeFiles\mapf.dir\src\planning\ReservationTable.cpp.obj -c C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\src\planning\ReservationTable.cpp
 
 CMakeFiles/mapf.dir/src/planning/ReservationTable.cpp.i: cmake_force
@@ -180,7 +195,7 @@ CMakeFiles/mapf.dir/src/sim/Simulation.cpp.obj: CMakeFiles/mapf.dir/flags.make
 CMakeFiles/mapf.dir/src/sim/Simulation.cpp.obj: CMakeFiles/mapf.dir/includes_CXX.rsp
 CMakeFiles/mapf.dir/src/sim/Simulation.cpp.obj: C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/sim/Simulation.cpp
 CMakeFiles/mapf.dir/src/sim/Simulation.cpp.obj: CMakeFiles/mapf.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/mapf.dir/src/sim/Simulation.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/mapf.dir/src/sim/Simulation.cpp.obj"
 	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/mapf.dir/src/sim/Simulation.cpp.obj -MF CMakeFiles\mapf.dir\src\sim\Simulation.cpp.obj.d -o CMakeFiles\mapf.dir\src\sim\Simulation.cpp.obj -c C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\src\sim\Simulation.cpp
 
 CMakeFiles/mapf.dir/src/sim/Simulation.cpp.i: cmake_force
@@ -195,7 +210,7 @@ CMakeFiles/mapf.dir/src/ui/App.cpp.obj: CMakeFiles/mapf.dir/flags.make
 CMakeFiles/mapf.dir/src/ui/App.cpp.obj: CMakeFiles/mapf.dir/includes_CXX.rsp
 CMakeFiles/mapf.dir/src/ui/App.cpp.obj: C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/ui/App.cpp
 CMakeFiles/mapf.dir/src/ui/App.cpp.obj: CMakeFiles/mapf.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/mapf.dir/src/ui/App.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/mapf.dir/src/ui/App.cpp.obj"
 	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/mapf.dir/src/ui/App.cpp.obj -MF CMakeFiles\mapf.dir\src\ui\App.cpp.obj.d -o CMakeFiles\mapf.dir\src\ui\App.cpp.obj -c C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\src\ui\App.cpp
 
 CMakeFiles/mapf.dir/src/ui/App.cpp.i: cmake_force
@@ -210,7 +225,7 @@ CMakeFiles/mapf.dir/src/ui/InputHandler.cpp.obj: CMakeFiles/mapf.dir/flags.make
 CMakeFiles/mapf.dir/src/ui/InputHandler.cpp.obj: CMakeFiles/mapf.dir/includes_CXX.rsp
 CMakeFiles/mapf.dir/src/ui/InputHandler.cpp.obj: C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/ui/InputHandler.cpp
 CMakeFiles/mapf.dir/src/ui/InputHandler.cpp.obj: CMakeFiles/mapf.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/mapf.dir/src/ui/InputHandler.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/mapf.dir/src/ui/InputHandler.cpp.obj"
 	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/mapf.dir/src/ui/InputHandler.cpp.obj -MF CMakeFiles\mapf.dir\src\ui\InputHandler.cpp.obj.d -o CMakeFiles\mapf.dir\src\ui\InputHandler.cpp.obj -c C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\src\ui\InputHandler.cpp
 
 CMakeFiles/mapf.dir/src/ui/InputHandler.cpp.i: cmake_force
@@ -225,7 +240,7 @@ CMakeFiles/mapf.dir/src/ui/Renderer.cpp.obj: CMakeFiles/mapf.dir/flags.make
 CMakeFiles/mapf.dir/src/ui/Renderer.cpp.obj: CMakeFiles/mapf.dir/includes_CXX.rsp
 CMakeFiles/mapf.dir/src/ui/Renderer.cpp.obj: C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/ui/Renderer.cpp
 CMakeFiles/mapf.dir/src/ui/Renderer.cpp.obj: CMakeFiles/mapf.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/mapf.dir/src/ui/Renderer.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/mapf.dir/src/ui/Renderer.cpp.obj"
 	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/mapf.dir/src/ui/Renderer.cpp.obj -MF CMakeFiles\mapf.dir\src\ui\Renderer.cpp.obj.d -o CMakeFiles\mapf.dir\src\ui\Renderer.cpp.obj -c C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\src\ui\Renderer.cpp
 
 CMakeFiles/mapf.dir/src/ui/Renderer.cpp.i: cmake_force
@@ -238,6 +253,7 @@ CMakeFiles/mapf.dir/src/ui/Renderer.cpp.s: cmake_force
 
 # Object files for target mapf
 mapf_OBJECTS = \
+"CMakeFiles/mapf.dir/src/core/DistanceCache.cpp.obj" \
 "CMakeFiles/mapf.dir/src/core/Grid.cpp.obj" \
 "CMakeFiles/mapf.dir/src/core/World.cpp.obj" \
 "CMakeFiles/mapf.dir/src/main.cpp.obj" \
@@ -253,6 +269,7 @@ mapf_OBJECTS = \
 # External object files for target mapf
 mapf_EXTERNAL_OBJECTS =
 
+mapf.exe: CMakeFiles/mapf.dir/src/core/DistanceCache.cpp.obj
 mapf.exe: CMakeFiles/mapf.dir/src/core/Grid.cpp.obj
 mapf.exe: CMakeFiles/mapf.dir/src/core/World.cpp.obj
 mapf.exe: CMakeFiles/mapf.dir/src/main.cpp.obj
@@ -272,7 +289,7 @@ mapf.exe: _deps/sfml-src/extlibs/libs-mingw/x64/libfreetype.a
 mapf.exe: CMakeFiles/mapf.dir/linkLibs.rsp
 mapf.exe: CMakeFiles/mapf.dir/objects1.rsp
 mapf.exe: CMakeFiles/mapf.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Linking CXX executable mapf.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\trist\Documents\Informatique\cpp\multi-robot-path-planning\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Linking CXX executable mapf.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\mapf.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

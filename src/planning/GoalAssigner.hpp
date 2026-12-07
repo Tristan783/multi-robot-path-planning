@@ -1,34 +1,40 @@
 // ============================================================================
 // planning/GoalAssigner.hpp
-// Décide QUEL robot va vers QUEL objectif. Séparé de la planification de chemin.
+// Décide QUELS objectifs chaque robot visite, et DANS QUEL ORDRE.
+// Séparé de la planification de chemin. Les distances viennent du DistanceCache.
 //
 // Règles du projet :
 //   - Objectif dédié (owner != ANY_ROBOT) -> uniquement ce robot.
 //   - Objectif partagé (owner == ANY_ROBOT) -> n'importe quel robot libre.
-// Pistes d'algos :
-//   v1 : glouton (dédiés d'abord, puis pour chaque objectif partagé le robot libre le plus proche)
-//   v2 : algorithme hongrois (affectation optimale, coût total minimal)
+//   - Objectif inatteignable -> il n'apparaît dans aucun itinéraire.
+// Algo : insertion gloutonne puis recherche locale (heuristique, pas optimal).
+//   On minimise d'abord l'itinéraire le plus long, puis la distance totale.
 // ============================================================================
 #pragma once
 #include <vector>
+#include "core/DistanceCache.hpp"
 #include "core/World.hpp"
 
 namespace mapf {
 
-struct Assignment {
-    RobotId robot;
-    GoalId  goal;
+struct Itinerary {
+    RobotId robot = 0;
+    std::vector<GoalId> goals;   // dans l'ordre de visite (peut être vide)
+    int estimatedLength = 0;     // nombre de pas, sans compter les autres robots
 };
 
 class GoalAssigner {
 public:
     virtual ~GoalAssigner() = default;
-    virtual std::vector<Assignment> assign(const World& world) = 0;
+    // Un itinéraire par robot. `cache` doit être à jour (ensureUpToDate).
+    virtual std::vector<Itinerary> assign(const World& world,
+                                          const DistanceCache& cache) = 0;
 };
 
 class GreedyAssigner : public GoalAssigner {
 public:
-    std::vector<Assignment> assign(const World& world) override;
+    std::vector<Itinerary> assign(const World& world,
+                                  const DistanceCache& cache) override;
 };
 
 }  // namespace mapf

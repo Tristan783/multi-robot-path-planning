@@ -5,6 +5,7 @@
 			"expression" : "C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/*.cpp",
 			"paths" : 
 			[
+				"C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/core/DistanceCache.cpp",
 				"C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/core/Grid.cpp",
 				"C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/core/World.cpp",
 				"C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/main.cpp",

@@ -291,6 +291,7 @@ CMakeFiles/mapf.dir/src/ui/App.cpp.obj: \
  C:/mingw64/include/c++/15.2.0/backward/auto_ptr.h \
  C:/mingw64/include/c++/15.2.0/bits/ranges_uninitialized.h \
  C:/mingw64/include/c++/15.2.0/pstl/glue_memory_defs.h \
+ C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/core/DistanceCache.hpp \
  C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/planning/GoalAssigner.hpp \
  C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/planning/Planner.hpp \
  C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/ui/InputHandler.hpp \

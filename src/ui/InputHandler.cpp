@@ -12,13 +12,6 @@ void InputHandler::handleEvent(const sf::Event& e) {
 
 void InputHandler::onMousePressed(const sf::Event::MouseButtonEvent& m) {
     Cell c = renderer_.pixelToCell({m.x, m.y});
-    // DONE : selon mode_ et m.button (Left / Right) :
-    //   Wall -> world_.grid().setBlocked(c, left)
-    //   Robot -> world_.addRobot(c) / removeAt(c)
-    //   SharedGoal -> world_.addGoal(c, ANY_ROBOT)
-    //   DedicatedGoal -> si pas de selectedRobot_ : sélectionner le robot sous le clic ;
-    //                    sinon addGoal(c, selectedRobot_)
-    // Après toute modification : probablement sim_.replan() (temps réel !).
     if (mode_ == EditMode::Wall) {
         if (m.button == sf::Mouse::Left) {
             world_.grid().setBlocked(c, true);
@@ -43,6 +36,7 @@ void InputHandler::onMousePressed(const sf::Event::MouseButtonEvent& m) {
             if (robotIdOpt.has_value()) {
                 selectedRobot_ = robotIdOpt.value();
             }
+            return;
         } else {
             if (m.button == sf::Mouse::Left) {
                 world_.addGoal(c, selectedRobot_);
@@ -53,7 +47,7 @@ void InputHandler::onMousePressed(const sf::Event::MouseButtonEvent& m) {
             }
         }
     }
-    sim_.replan();
+    sim_.invalidatePlans();
 }
 
 void InputHandler::onKeyPressed(const sf::Event::KeyEvent& k) {
@@ -63,6 +57,7 @@ void InputHandler::onKeyPressed(const sf::Event::KeyEvent& k) {
         case sf::Keyboard::Num3: mode_ = EditMode::SharedGoal;    break;
         case sf::Keyboard::Num4: mode_ = EditMode::DedicatedGoal; break;
         case sf::Keyboard::Space:     sim_.setRunning(!sim_.isRunning()); break;
+        case sf::Keyboard::M:         // recalcule tout : distances, itinéraires, A*
         case sf::Keyboard::R:         sim_.replan(); break;
         case sf::Keyboard::BackSpace: sim_.reset();  break;
         // TODO : C = effacer tout, touche pour changer d'algo (setPlanner)...

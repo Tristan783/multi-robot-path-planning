@@ -1,8 +1,3 @@
-// ============================================================================
-// core/World.hpp
-// L'état "statique" du problème : grille + robots + objectifs.
-// C'est ce que l'éditeur visuel modifie et ce que les planners lisent.
-// ============================================================================
 #pragma once
 #include <optional>
 #include <vector>
@@ -13,15 +8,15 @@ namespace mapf {
 
 struct Robot {
     RobotId id = 0;
-    Cell start;      // position initiale (pour pouvoir faire "reset")
-    Cell pos;        // position courante (mise à jour par la simulation)
+    Cell start;
+    Cell pos;
 };
 
 struct Goal {
     GoalId id = 0;
     Cell pos;
-    RobotId owner = ANY_ROBOT;   // ANY_ROBOT = n'importe quel robot ; sinon robot dédié
-    bool done = false;           // atteint ?
+    RobotId owner = ANY_ROBOT;
+    bool done = false;
     bool isShared() const { return owner == ANY_ROBOT; }
 };
 
@@ -37,16 +32,16 @@ public:
     std::vector<Robot>& robots() { return robots_; }
     std::vector<Goal>&  goals()  { return goals_; }
 
-    // --- édition (appelée par l'UI) ---
-    // Retourne false si la case est bloquée / déjà occupée.
     bool addRobot(Cell c);
     bool addGoal(Cell c, RobotId owner = ANY_ROBOT);
-    void removeAt(Cell c);                 // enlève robot/objectif sur cette case
-    void resetRobotsToStart();             // remet pos = start, goals.done = false
+    void removeAt(Cell c);
+    void resetRobotsToStart();
 
-    // --- requêtes ---
     std::optional<RobotId> robotAt(Cell c) const;
     std::optional<GoalId>  goalAt(Cell c) const;
+
+    const Robot* findRobot(RobotId id) const;
+    const Goal*  findGoal(GoalId id) const;
 
 private:
     Grid grid_;

@@ -4,6 +4,7 @@
 # SRC_FILES at CMakeLists.txt:33 (file)
 file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false "C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/*.cpp")
 set(OLD_GLOB
+  "C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/core/DistanceCache.cpp"
   "C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/core/Grid.cpp"
   "C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/core/World.cpp"
   "C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/main.cpp"

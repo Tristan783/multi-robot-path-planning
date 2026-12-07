@@ -1,4 +1,6 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/mapf.dir/src/core/DistanceCache.cpp.obj"
+  "CMakeFiles/mapf.dir/src/core/DistanceCache.cpp.obj.d"
   "CMakeFiles/mapf.dir/src/core/Grid.cpp.obj"
   "CMakeFiles/mapf.dir/src/core/Grid.cpp.obj.d"
   "CMakeFiles/mapf.dir/src/core/World.cpp.obj"

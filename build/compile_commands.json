@@ -1,6 +1,12 @@
 [
 {
   "directory": "C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/build",
+  "command": "C:\\mingw64\\bin\\g++.exe -DSFML_STATIC @CMakeFiles/mapf.dir/includes_CXX.rsp -g -std=c++20 -Wall -Wextra -o CMakeFiles\\mapf.dir\\src\\core\\DistanceCache.cpp.obj -c C:\\Users\\trist\\Documents\\Informatique\\cpp\\multi-robot-path-planning\\src\\core\\DistanceCache.cpp",
+  "file": "C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/core/DistanceCache.cpp",
+  "output": "CMakeFiles/mapf.dir/src/core/DistanceCache.cpp.obj"
+},
+{
+  "directory": "C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/build",
   "command": "C:\\mingw64\\bin\\g++.exe -DSFML_STATIC @CMakeFiles/mapf.dir/includes_CXX.rsp -g -std=c++20 -Wall -Wextra -o CMakeFiles\\mapf.dir\\src\\core\\Grid.cpp.obj -c C:\\Users\\trist\\Documents\\Informatique\\cpp\\multi-robot-path-planning\\src\\core\\Grid.cpp",
   "file": "C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/core/Grid.cpp",
   "output": "CMakeFiles/mapf.dir/src/core/Grid.cpp.obj"

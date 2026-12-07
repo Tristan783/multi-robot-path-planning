@@ -177,27 +177,28 @@ CMakeFiles/mapf.dir/src/sim/Simulation.cpp.obj: \
  C:/mingw64/include/c++/15.2.0/bits/stl_vector.h \
  C:/mingw64/include/c++/15.2.0/bits/stl_bvector.h \
  C:/mingw64/include/c++/15.2.0/bits/vector.tcc \
+ C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/core/DistanceCache.hpp \
+ C:/mingw64/include/c++/15.2.0/unordered_map \
+ C:/mingw64/include/c++/15.2.0/bits/unordered_map.h \
+ C:/mingw64/include/c++/15.2.0/bits/hashtable.h \
+ C:/mingw64/include/c++/15.2.0/bits/hashtable_policy.h \
+ C:/mingw64/include/c++/15.2.0/bits/enable_special_members.h \
+ C:/mingw64/include/c++/15.2.0/bits/node_handle.h \
+ C:/mingw64/include/c++/15.2.0/bits/erase_if.h \
+ C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/core/Grid.hpp \
+ C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/core/Types.hpp \
+ C:/mingw64/include/c++/15.2.0/functional \
+ C:/mingw64/include/c++/15.2.0/bits/std_function.h \
+ C:/mingw64/include/c++/15.2.0/array \
  C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/core/World.hpp \
  C:/mingw64/include/c++/15.2.0/optional \
- C:/mingw64/include/c++/15.2.0/bits/enable_special_members.h \
- C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/core/Grid.hpp \
+ C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/planning/GoalAssigner.hpp \
+ C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/planning/Planner.hpp \
+ C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/planning/PrioritizedPlanner.hpp \
  C:/mingw64/include/c++/15.2.0/algorithm \
  C:/mingw64/include/c++/15.2.0/bits/stl_algo.h \
  C:/mingw64/include/c++/15.2.0/bits/algorithmfwd.h \
  C:/mingw64/include/c++/15.2.0/bits/stl_heap.h \
  C:/mingw64/include/c++/15.2.0/bits/uniform_int_dist.h \
  C:/mingw64/include/c++/15.2.0/bits/ranges_algo.h \
- C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h \
- C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/core/Types.hpp \
- C:/mingw64/include/c++/15.2.0/functional \
- C:/mingw64/include/c++/15.2.0/bits/std_function.h \
- C:/mingw64/include/c++/15.2.0/unordered_map \
- C:/mingw64/include/c++/15.2.0/bits/unordered_map.h \
- C:/mingw64/include/c++/15.2.0/bits/hashtable.h \
- C:/mingw64/include/c++/15.2.0/bits/hashtable_policy.h \
- C:/mingw64/include/c++/15.2.0/bits/node_handle.h \
- C:/mingw64/include/c++/15.2.0/bits/erase_if.h \
- C:/mingw64/include/c++/15.2.0/array \
- C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/planning/GoalAssigner.hpp \
- C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/planning/Planner.hpp \
- C:/Users/trist/Documents/Informatique/cpp/multi-robot-path-planning/src/planning/PrioritizedPlanner.hpp
+ C:/mingw64/include/c++/15.2.0/pstl/glue_algorithm_defs.h

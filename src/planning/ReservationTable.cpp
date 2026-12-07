@@ -13,6 +13,7 @@ void ReservationTable::reservePath(const Path& path) {
         edges_.insert({path[t-1], path[t], t-1});
     }
     occupied_[path[size-1]] = size-1;
+    if (size-1 > latest_) latest_ = size-1;
 }
 bool ReservationTable::isVertexFree(Cell c, Time t) const {
     auto it = occupied_.find(c);
@@ -23,12 +24,13 @@ bool ReservationTable::isVertexFree(Cell c, Time t) const {
 }
 
 bool ReservationTable::isEdgeFree(Cell from, Cell to, Time t) const {
-    return !edges_.contains({from, to, t});
+    return !edges_.contains({to, from, t});
 }
 void ReservationTable::clear() {
     nodes_.clear();
     edges_.clear();
     occupied_.clear();
+    latest_ = 0;
 }
 
 }  // namespace mapf
