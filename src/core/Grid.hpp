@@ -21,13 +21,23 @@ public:
 
     bool inBounds(Cell c) const;
     bool isBlocked(Cell c) const;      
-    void setBlocked(Cell c, bool blocked);
+    bool setBlocked(Cell c, bool blocked);
     void clear();
 
     bool isBlockedIndex(int i) const { return blocked_[i] != 0; }
     int  indexOf(Cell c) const { return c.y * width_ + c.x; }
 
     std::vector<Cell> neighbors(Cell c) const;
+
+    template <typename F>
+    void forEachNeighbor(Cell c, F&& fn) const {
+        if (!inBounds(c)) return;
+        const int idx = indexOf(c);
+        if (c.x > 0 && !blocked_[idx - 1])            fn(Cell{c.x - 1, c.y});
+        if (c.x + 1 < width_ && !blocked_[idx + 1])   fn(Cell{c.x + 1, c.y});
+        if (c.y > 0 && !blocked_[idx - width_])       fn(Cell{c.x, c.y - 1});
+        if (c.y + 1 < height_ && !blocked_[idx + width_]) fn(Cell{c.x, c.y + 1});
+    }
 
     std::size_t journalEnd() const { return base_ + log_.size(); }
     bool changesSince(std::size_t cursor, std::vector<WallChange>& out) const;

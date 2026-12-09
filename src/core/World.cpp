@@ -8,7 +8,7 @@ bool World::addRobot(Cell c) {
     if (robotAt(c).has_value()) return false;
     RobotId id = generateRobotId_();
     robots_.push_back({id, c, c});
-    return false;
+    return true;
 }
 
 bool World::addGoal(Cell c, RobotId owner) {
@@ -26,22 +26,26 @@ bool World::addGoal(Cell c, RobotId owner) {
     }
     GoalId id = generateGoalId_();
     goals_.push_back({id, c, owner, false});
-    return false;
+    return true;
 }
 
-void World::removeAt(Cell c) {
-    if (robotAt(c).has_value()) {
-        RobotId robotId = robotAt(c).value();
+bool World::removeAt(Cell c) {
+    bool removed = false;
+    if (auto robotIdOpt = robotAt(c); robotIdOpt.has_value()) {
+        RobotId robotId = *robotIdOpt;
         robots_.erase(std::remove_if(robots_.begin(), robots_.end(),
             [robotId](const Robot& r) { return r.id == robotId; }),
             robots_.end());
+        removed = true;
     }
-    if (goalAt(c).has_value()) {
-        GoalId goalId = goalAt(c).value();
+    if (auto goalIdOpt = goalAt(c); goalIdOpt.has_value()) {
+        GoalId goalId = *goalIdOpt;
         goals_.erase(std::remove_if(goals_.begin(), goals_.end(),
             [goalId](const Goal& g) { return g.id == goalId; }),
             goals_.end());
+        removed = true;
     }
+    return removed;
 }
 
 void World::resetRobotsToStart() {
@@ -69,6 +73,14 @@ std::optional<GoalId> World::goalAt(Cell c) const {
         }
     }
     return std::nullopt;
+}
+
+void World::clear() {
+    robots_.clear();
+    goals_.clear();
+    nextRobotId_ = 0;
+    nextGoalId_ = 0;
+    grid_.clear();
 }
 
 const Robot* World::findRobot(RobotId id) const {

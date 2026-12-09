@@ -35,3 +35,18 @@ add_executable(mapf ${SRC_FILES})
 target_include_directories(mapf PRIVATE src)   # -> #include "core/Grid.hpp"
 target_compile_options(mapf PRIVATE -Wall -Wextra)
 target_link_libraries(mapf PRIVATE sfml-graphics sfml-window sfml-system)
+
+add_executable(mapf_bench
+    tests/bench_pipeline.cpp
+    src/core/Grid.cpp
+    src/core/World.cpp
+    src/core/DistanceCache.cpp
+    src/planning/AStar.cpp
+    src/planning/GoalAssigner.cpp
+    src/planning/PrioritizedPlanner.cpp
+    src/planning/ReservationTable.cpp
+    src/sim/PlanOrchestrator.cpp
+    src/sim/Simulation.cpp
+)
+target_include_directories(mapf_bench PRIVATE src)
+target_compile_options(mapf_bench PRIVATE -Wall -Wextra)

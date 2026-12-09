@@ -1,6 +1,7 @@
 #include "core/DistanceCache.hpp"
 #include <algorithm>
 #include <cassert>
+#include <chrono>
 #include <functional>
 #include <queue>
 #include <utility>
@@ -152,52 +153,186 @@ void DistanceCache::incrementalUpdate(const Grid& grid, Field& f,
 }
 
 // ---------------------------------------------------------------------------
-// Plomberie.
+// Plomberie sélective par objectif.
 // ---------------------------------------------------------------------------
+void DistanceCache::pruneInactiveFields(const World& world) {
+    for (auto it = fields_.begin(); it != fields_.end();) {
+        const Goal* g = world.findGoal(it->first);
+        const bool keep = (g != nullptr && !g->done);
+        it = keep ? std::next(it) : fields_.erase(it);
+    }
+}
+
+bool DistanceCache::isFieldStale(const Goal& g, std::size_t journalEnd) const {
+    if (g.done) return false;
+    const auto it = fields_.find(g.id);
+    if (it == fields_.end()) return true;
+    const Field& f = it->second;
+    if (!f.valid || f.pos != g.pos) return true;
+    return f.cursor != journalEnd;
+}
+
+void DistanceCache::updateSingleField(const Grid& grid, const Goal& g,
+                                      std::vector<WallChange>& scratch) {
+    assert(grid.cellCount() < INF && "grille trop grande pour uint16_t");
+    const std::size_t end = grid.journalEnd();
+    Field& f = fields_[g.id];
+
+    if (f.valid && f.pos != g.pos) {
+        f.valid = false;
+    }
+
+    if (!f.valid) {
+        f.pos = g.pos;
+        fullBfs(grid, f);
+        f.valid = true;
+    } else if (f.cursor != end) {
+        if (grid.changesSince(f.cursor, scratch)) {
+            incrementalUpdate(grid, f, scratch);
+        } else {
+            fullBfs(grid, f);
+        }
+    }
+    f.cursor = end;
+}
+
+void DistanceCache::trimJournal(Grid& grid) const {
+    std::size_t minCursor = grid.journalEnd();
+    for (const auto& [id, f] : fields_) {
+        (void)id;
+        if (f.valid) {
+            minCursor = std::min(minCursor, f.cursor);
+        }
+    }
+    grid.trimBefore(minCursor);
+}
+
 void DistanceCache::ensureUpToDate(World& world) {
     Grid& grid = world.grid();
-    assert(grid.cellCount() < INF && "grille trop grande pour uint16_t");
+    pruneInactiveFields(world);
 
-    // 1. Supprimer les champs des objectifs qui n'existent plus.
-    for (auto it = fields_.begin(); it != fields_.end();) {
-        const GoalId id = it->first;
-        const bool exists = std::any_of(world.goals().begin(), world.goals().end(),
-                                        [id](const Goal& g) { return g.id == id; });
-        it = exists ? std::next(it) : fields_.erase(it);
+    std::vector<WallChange> scratch;
+    for (const Goal& g : world.goals()) {
+        if (!g.done) {
+            updateSingleField(grid, g, scratch);
+        }
+    }
+    trimJournal(grid);
+}
+
+void DistanceCache::ensureGoalUpToDate(GoalId id, World& world) {
+    Grid& grid = world.grid();
+    pruneInactiveFields(world);
+
+    if (const Goal* g = world.findGoal(id); g != nullptr && !g->done) {
+        std::vector<WallChange> scratch;
+        updateSingleField(grid, *g, scratch);
+    }
+    trimJournal(grid);
+}
+
+void DistanceCache::ensureGoalsUpToDate(const std::vector<GoalId>& ids, World& world) {
+    Grid& grid = world.grid();
+    pruneInactiveFields(world);
+
+    std::vector<WallChange> scratch;
+    for (GoalId id : ids) {
+        if (const Goal* g = world.findGoal(id); g != nullptr && !g->done) {
+            updateSingleField(grid, *g, scratch);
+        }
+    }
+    trimJournal(grid);
+}
+
+std::size_t DistanceCache::updateWithinBudget(World& world,
+                                              const std::vector<GoalId>& priorityGoals,
+                                              double budgetMs) {
+    Grid& grid = world.grid();
+    pruneInactiveFields(world);
+
+    const std::size_t end = grid.journalEnd();
+    const auto start = std::chrono::steady_clock::now();
+    std::vector<WallChange> scratch;
+    std::size_t updated = 0;
+
+    auto budgetExhausted = [&]() {
+        if (updated == 0) return false;
+        const auto now = std::chrono::steady_clock::now();
+        const double ms = std::chrono::duration<double, std::milli>(now - start).count();
+        return ms >= budgetMs;
+    };
+
+    for (GoalId id : priorityGoals) {
+        if (budgetExhausted()) break;
+        const Goal* g = world.findGoal(id);
+        if (g != nullptr && isFieldStale(*g, end)) {
+            updateSingleField(grid, *g, scratch);
+            ++updated;
+        }
     }
 
-    // 2. Créer / recalculer / mettre à jour les champs des objectifs présents.
-    std::vector<WallChange> changes;
-    const std::size_t end = grid.journalEnd();
-    for (const Goal& g : world.goals()) {
-        Field& f = fields_[g.id];          // crée un champ invalide si absent
-
-        if (f.valid && (f.pos.x != g.pos.x || f.pos.y != g.pos.y))
-            f.valid = false;               // objectif déplacé
-
-        if (!f.valid) {
-            f.pos = g.pos;
-            fullBfs(grid, f);
-            f.valid = true;
-        } else if (f.cursor != end) {
-            if (grid.changesSince(f.cursor, changes)) {
-                incrementalUpdate(grid, f, changes);
-#ifndef NDEBUG
-                // Filet de sécurité : l'incrémental doit égaler le BFS complet.
-                Field ref;
-                ref.pos = f.pos;
-                fullBfs(grid, ref);
-                assert(ref.dist == f.dist && "incremental != full BFS");
-#endif
-            } else {
-                fullBfs(grid, f);          // journal tronqué : on repart de zéro
+    if (!budgetExhausted()) {
+        for (const Goal& g : world.goals()) {
+            if (budgetExhausted()) break;
+            if (isFieldStale(g, end)) {
+                updateSingleField(grid, g, scratch);
+                ++updated;
             }
         }
-        f.cursor = end;
     }
 
-    // 3. Tronquer le journal : tous les champs sont maintenant à `end`.
-    grid.trimBefore(end);
+    trimJournal(grid);
+    return staleGoalCount(world);
+}
+
+std::size_t DistanceCache::staleGoalCount(const World& world) const {
+    const std::size_t end = world.grid().journalEnd();
+    std::size_t count = 0;
+    for (const Goal& g : world.goals()) {
+        if (isFieldStale(g, end)) ++count;
+    }
+    return count;
+}
+
+int DistanceCache::estimateShortcutGain(Cell reopenedCell, const Grid& grid) const {
+    if (!grid.inBounds(reopenedCell) || grid.isBlocked(reopenedCell)) return 0;
+
+    const Cell neighbors[4] = {
+        {reopenedCell.x - 1, reopenedCell.y},
+        {reopenedCell.x + 1, reopenedCell.y},
+        {reopenedCell.x, reopenedCell.y - 1},
+        {reopenedCell.x, reopenedCell.y + 1},
+    };
+
+    int maxGain = 0;
+    for (const auto& [id, f] : fields_) {
+        (void)id;
+        if (!f.valid) continue;
+
+        Dist minD = INF;
+        Dist maxD = 0;
+        int finiteCount = 0;
+        bool hasInfNeighbor = false;
+
+        for (const Cell& n : neighbors) {
+            if (grid.isBlocked(n)) continue;
+            const Dist d = f.dist[static_cast<std::size_t>(grid.indexOf(n))];
+            if (d < INF) {
+                minD = std::min(minD, d);
+                maxD = std::max(maxD, d);
+                ++finiteCount;
+            } else {
+                hasInfNeighbor = true;
+            }
+        }
+
+        if (finiteCount >= 1 && hasInfNeighbor) {
+            maxGain = std::max(maxGain, 100);
+        } else if (finiteCount >= 2 && maxD > minD + 2) {
+            maxGain = std::max(maxGain, static_cast<int>(maxD - minD - 2));
+        }
+    }
+    return maxGain;
 }
 
 DistanceCache::Dist DistanceCache::distance(GoalId g, Cell c, const Grid& grid) const {

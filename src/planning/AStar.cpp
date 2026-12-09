@@ -67,12 +67,18 @@ std::optional<Path> spaceTimeAStarTour(const Grid& grid, Cell start,
     };
 
     std::vector<Node> nodes;
+    nodes.reserve(256);
     std::priority_queue<QueueEntry> open;
     std::unordered_set<std::uint64_t> visited;
+    visited.reserve(256);
 
     const std::size_t startLeg = advance(start, 0);
+    const int startH = heuristic(start, startLeg);
+    if (startH >= DistanceCache::INF) {
+        return std::nullopt;
+    }
     nodes.push_back({start, 0, startLeg, noParent});
-    open.push({heuristic(start, startLeg), 0, 0});
+    open.push({startH, 0, 0});
     visited.insert(key(start, 0, startLeg));
 
     while (!open.empty()) {
@@ -116,9 +122,7 @@ std::optional<Path> spaceTimeAStarTour(const Grid& grid, Cell start,
             open.push({nextTime + h, nextTime, nodes.size() - 1});
         };
 
-        for (Cell next : grid.neighbors(current.cell)) {
-            expand(next);
-        }
+        grid.forEachNeighbor(current.cell, expand);
         expand(current.cell);  // Wait in place.
     }
     return std::nullopt;

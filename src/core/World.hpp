@@ -34,7 +34,7 @@ public:
 
     bool addRobot(Cell c);
     bool addGoal(Cell c, RobotId owner = ANY_ROBOT);
-    void removeAt(Cell c);
+    bool removeAt(Cell c);
     void resetRobotsToStart();
 
     std::optional<RobotId> robotAt(Cell c) const;
@@ -42,6 +42,8 @@ public:
 
     const Robot* findRobot(RobotId id) const;
     const Goal*  findGoal(GoalId id) const;
+
+    void clear();
 
 private:
     Grid grid_;

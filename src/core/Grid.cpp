@@ -15,13 +15,14 @@ bool Grid::isBlocked(Cell c) const {
     return !inBounds(c) || blocked_[indexOf(c)] != 0;
 }
 
-void Grid::setBlocked(Cell c, bool blocked) {
-    if (!inBounds(c)) return;
+bool Grid::setBlocked(Cell c, bool blocked) {
+    if (!inBounds(c)) return false;
     const std::uint8_t v = blocked ? 1 : 0;
     std::uint8_t& slot = blocked_[indexOf(c)];
-    if (slot == v) return;
+    if (slot == v) return false;
     slot = v;
     log_.push_back({c, blocked});
+    return true;
 }
 
 void Grid::clear() {
