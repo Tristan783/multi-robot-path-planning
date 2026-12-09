@@ -1,10 +1,15 @@
-=== FAIT ===
-[x] Corrections de base : valeurs de retour Grid/World, déduplication drag dans InputHandler, Renderer::drawGrid sur sf::VertexArray, suppression du double fullBfs Debug dans DistanceCache
-[x] Profiler léger + HUD en bas de fenêtre (FPS, Frame/Render, Cache/Assign/Plan, état Orchestrateur, goulot dominant) + suite de benchmarks (tests/bench_pipeline.cpp)
-[x] GreedyAssigner Option A + Option B + Option C : matrices plates, deltas O(1) sans copie, warm-start + anytime, insertPending en O(G^2) + élagage K-plus-proches pour G > 40
-[x] DistanceCache sélectif par objectif : ensureGoalUpToDate, ensureGoalsUpToDate, updateWithinBudget, trimBefore(minCursor), purge des objectifs done, estimateShortcutGain O(4)
-[x] Briques Planning : Grid::forEachNeighbor sans allocation, ReservationTable compactée, AStar pré-check atteignabilité, PrioritizedPlanner::replanSubset (Niveau 1) + horizon resserré + logs désactivés par défaut
-[x] PlanOrchestrator adaptatif : index inverse cellUsers_, hiérarchie 4 niveaux (0 différer, 1 local, 2 chemins, 3 complet), debounce drag + sécurité immédiate en mouvement, driftRatio, cooldown adaptatif, time-slicing cache
+=== FAIT (Socle & Phases 1-2) ===
+[x] Corrections de base, Profiler léger, GreedyAssigner Option A+B+C (O(G^2) + élagage), DistanceCache sélectif, PrioritizedPlanner::replanSubset, PlanOrchestrator adaptatif 4 niveaux
+[x] Phase 1 : Dear ImGui + ImGui-SFML intégrés via FetchContent, build basculé en Release, panneau latéral pro (outils, simulation, profiler/orchestrateur), caméra zoom molette vers curseur + pan clic milieu + F11 plein écran
+[x] Phase 2 : Format unifié .mapf dans presets/ (6 presets intégrés + Save as Preset + chargement 1-clic) et MapGenerator multi-styles (Random, Warehouse, Maze, Rooms) à taille variable
 
-=== BONUS OPTIONNEL PLUS TARD ===
-[ ] Déporter les Niveaux 2/3 dans un std::thread de fond avec numéro de version atomique pour garantir 60 FPS constants même sur des cartes géantes à froid
+=== PHASE 3 : Laboratoire Multi-Algorithmes & Comparateur ===
+[ ] CBS (Conflict-Based Search) : solveur optimal par arbre de contraintes + timeout de sécurité
+[ ] MAPF-LNS (Large Neighborhood Search) : amélioration anytime sur sous-groupes de robots
+[ ] WHCA* (Windowed Hierarchical Cooperative A*) : planification à fenêtre glissante
+[ ] Assignateur naïf (plus proche voisin) pour comparer à GreedyAssigner
+[ ] Tableau comparateur en direct dans le panneau latéral (Makespan, Sum-of-Costs, Temps ms, Conflits) + switch d'algo actif + bouton "Comparer tous"
+
+=== PHASE 4 : Bonus Perf & Finitions ===
+[ ] Déporter les Niveaux 2/3 de PlanOrchestrator dans un std::thread de fond avec version atomique
+[ ] Export des résultats comparatifs (CSV / Markdown)

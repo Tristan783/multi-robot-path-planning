@@ -62,6 +62,20 @@ void Simulation::invalidatePlans() {
     orchestrator_.reset();
 }
 
+void Simulation::onWorldReplaced() {
+    cache_.clear();
+    plans_.clear();
+    itineraries_.clear();
+    orchestrator_.reset();
+    replanStats_.reset();
+    time_ = 0;
+    accumulator_ = 0.0;
+    running_ = false;
+    if (!world_.robots().empty()) {
+        forceFullReplan();
+    }
+}
+
 void Simulation::update(double dtSeconds) {
     orchestrator_.tick(dtSeconds, world_, cache_, *assigner_, *planner_,
                        itineraries_, plans_, time_, accumulator_,

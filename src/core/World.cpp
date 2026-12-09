@@ -11,6 +11,14 @@ bool World::addRobot(Cell c) {
     return true;
 }
 
+bool World::addRobotWithId(RobotId id, Cell c) {
+    if (id < 0 || grid_.isBlocked(c)) return false;
+    if (robotAt(c).has_value() || findRobot(id) != nullptr) return false;
+    robots_.push_back({id, c, c});
+    nextRobotId_ = std::max(nextRobotId_, id + 1);
+    return true;
+}
+
 bool World::addGoal(Cell c, RobotId owner) {
     if (grid_.isBlocked(c)) return false;
     if (goalAt(c).has_value()) return false;
@@ -81,6 +89,14 @@ void World::clear() {
     nextRobotId_ = 0;
     nextGoalId_ = 0;
     grid_.clear();
+}
+
+void World::resize(int width, int height) {
+    robots_.clear();
+    goals_.clear();
+    nextRobotId_ = 0;
+    nextGoalId_ = 0;
+    grid_.resize(width, height);
 }
 
 const Robot* World::findRobot(RobotId id) const {

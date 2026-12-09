@@ -33,9 +33,11 @@ public:
     std::vector<Goal>&  goals()  { return goals_; }
 
     bool addRobot(Cell c);
+    bool addRobotWithId(RobotId id, Cell c);
     bool addGoal(Cell c, RobotId owner = ANY_ROBOT);
     bool removeAt(Cell c);
     void resetRobotsToStart();
+    void resize(int width, int height);
 
     std::optional<RobotId> robotAt(Cell c) const;
     std::optional<GoalId>  goalAt(Cell c) const;

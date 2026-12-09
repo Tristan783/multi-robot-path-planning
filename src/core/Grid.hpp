@@ -23,6 +23,7 @@ public:
     bool isBlocked(Cell c) const;      
     bool setBlocked(Cell c, bool blocked);
     void clear();
+    void resize(int width, int height);
 
     bool isBlockedIndex(int i) const { return blocked_[i] != 0; }
     int  indexOf(Cell c) const { return c.y * width_ + c.x; }

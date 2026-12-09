@@ -12,13 +12,20 @@ const char* InputHandler::modeName() const {
     return "Unknown";
 }
 
-void InputHandler::handleEvent(const sf::Event& e, const sf::RenderTarget& target) {
+void InputHandler::endDrag() {
+    lastDragCell_.reset();
+    sim_.setUserEditing(false);
+}
+
+void InputHandler::handleEvent(const sf::Event& e,
+                               const sf::RenderTarget& target,
+                               const sf::View& gridView) {
     switch (e.type) {
-        case sf::Event::MouseMoved:          onMouseMoved(e.mouseMove, target);     break;
-        case sf::Event::MouseButtonPressed:  onMousePressed(e.mouseButton, target); break;
-        case sf::Event::MouseButtonReleased: onMouseReleased(e.mouseButton);        break;
-        case sf::Event::MouseLeft:           hoveredCell_.reset();                  break;
-        case sf::Event::KeyPressed:          onKeyPressed(e.key);                   break;
+        case sf::Event::MouseMoved:          onMouseMoved(e.mouseMove, target, gridView);     break;
+        case sf::Event::MouseButtonPressed:  onMousePressed(e.mouseButton, target, gridView); break;
+        case sf::Event::MouseButtonReleased: onMouseReleased(e.mouseButton);                  break;
+        case sf::Event::MouseLeft:           hoveredCell_.reset();                            break;
+        case sf::Event::KeyPressed:          onKeyPressed(e.key);                             break;
         default: break;
     }
 }
@@ -70,8 +77,11 @@ bool InputHandler::applyEditAt(Cell c, sf::Mouse::Button button) {
 }
 
 void InputHandler::onMousePressed(const sf::Event::MouseButtonEvent& m,
-                                  const sf::RenderTarget& target) {
-    const sf::Vector2f worldPos = target.mapPixelToCoords({m.x, m.y});
+                                  const sf::RenderTarget& target,
+                                  const sf::View& gridView) {
+    if (m.button != sf::Mouse::Left && m.button != sf::Mouse::Right) return;
+
+    const sf::Vector2f worldPos = target.mapPixelToCoords({m.x, m.y}, gridView);
     const Cell c = renderer_.worldToCell(worldPos);
     hoveredCell_ = world_.grid().inBounds(c) ? std::optional<Cell>(c) : std::nullopt;
     lastDragCell_ = c;
@@ -88,8 +98,7 @@ void InputHandler::onMousePressed(const sf::Event::MouseButtonEvent& m,
 }
 
 void InputHandler::onMouseReleased(const sf::Event::MouseButtonEvent& /*m*/) {
-    lastDragCell_.reset();
-    sim_.setUserEditing(false);
+    endDrag();
 }
 
 void InputHandler::onKeyPressed(const sf::Event::KeyEvent& k) {
@@ -113,8 +122,9 @@ void InputHandler::onKeyPressed(const sf::Event::KeyEvent& k) {
 }
 
 void InputHandler::onMouseMoved(const sf::Event::MouseMoveEvent& m,
-                                const sf::RenderTarget& target) {
-    const sf::Vector2f worldPos = target.mapPixelToCoords({m.x, m.y});
+                                const sf::RenderTarget& target,
+                                const sf::View& gridView) {
+    const sf::Vector2f worldPos = target.mapPixelToCoords({m.x, m.y}, gridView);
     const Cell c = renderer_.worldToCell(worldPos);
     hoveredCell_ = world_.grid().inBounds(c) ? std::optional<Cell>(c) : std::nullopt;
 

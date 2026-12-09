@@ -1,5 +1,7 @@
 #include "core/DistanceCache.hpp"
 #include "core/Grid.hpp"
+#include "core/MapGenerator.hpp"
+#include "core/SceneIO.hpp"
 #include "core/World.hpp"
 #include "planning/GoalAssigner.hpp"
 #include "planning/PrioritizedPlanner.hpp"
@@ -11,6 +13,7 @@
 #include <cmath>
 #include <cstdint>
 #include <cstdio>
+#include <filesystem>
 #include <iostream>
 #include <random>
 #include <sstream>
@@ -518,6 +521,76 @@ void testPlanOrchestrator() {
     std::cout << "[PASS] PlanOrchestrator (Level 0/1/3, drag debounce, shortcut, drift)\n";
 }
 
+void testSceneIOAndGenerator() {
+    // 1. Test all 4 MapGenerator styles
+    for (MapStyle style : {MapStyle::RandomObstacles, MapStyle::Warehouse,
+                           MapStyle::Maze, MapStyle::Rooms}) {
+        World w(10, 10);
+        GeneratorParams p;
+        p.width = 24;
+        p.height = 18;
+        p.wallPercent = 20;
+        p.robotCount = 4;
+        p.goalCount = 10;
+        p.style = style;
+        p.seed = 77;
+        generateMap(w, p);
+        assert(w.grid().width() == 24 && w.grid().height() == 18);
+        assert(w.robots().size() == 4);
+        assert(w.goals().size() == 10);
+    }
+
+    // 2. Round-trip saveScene / loadScene
+    World orig(16, 12);
+    orig.grid().setBlocked({4, 5}, true);
+    orig.grid().setBlocked({4, 6}, true);
+    orig.addRobotWithId(2, {1, 1});
+    orig.addRobotWithId(5, {10, 8});
+    orig.addGoal({12, 3}, ANY_ROBOT);
+    orig.addGoal({7, 9}, 5);
+
+    const std::filesystem::path tmpFile =
+        std::filesystem::temp_directory_path() / "mapf_roundtrip_test.mapf";
+    const bool saved = saveScene(orig, tmpFile.string(), "Roundtrip Test");
+    assert(saved);
+    (void)saved;
+
+    World loaded(4, 4);
+    std::string loadedName;
+    const bool okLoad = loadScene(loaded, tmpFile.string(), &loadedName);
+    assert(okLoad);
+    (void)okLoad;
+    assert(loadedName == "Roundtrip Test");
+    assert(loaded.grid().width() == 16 && loaded.grid().height() == 12);
+    assert(loaded.grid().isBlocked({4, 5}) && loaded.grid().isBlocked({4, 6}));
+    assert(!loaded.grid().isBlocked({0, 0}));
+    assert(loaded.robots().size() == 2);
+    assert(loaded.findRobot(2) != nullptr && loaded.findRobot(2)->pos == (Cell{1, 1}));
+    assert(loaded.findRobot(5) != nullptr && loaded.findRobot(5)->pos == (Cell{10, 8}));
+    assert(loaded.goals().size() == 2);
+    assert(loaded.goals()[0].pos == (Cell{12, 3}) && loaded.goals()[0].owner == ANY_ROBOT);
+    assert(loaded.goals()[1].pos == (Cell{7, 9}) && loaded.goals()[1].owner == 5);
+    std::filesystem::remove(tmpFile);
+
+    // 3. Default presets creation, listing, loading, and planning validity
+    const std::string dir = resolvePresetsDir();
+    ensureDefaultPresets(dir);
+    const std::vector<PresetInfo> presets = listPresets(dir);
+    assert(presets.size() >= 6);
+    for (const PresetInfo& info : presets) {
+        World pw(4, 4);
+        assert(loadScene(pw, info.path));
+        Simulation sim(pw);
+        {
+            CoutSilencer silence;
+            sim.replan(false);
+        }
+        assertValidPlans(pw, sim.plans(), "preset " + info.name);
+    }
+
+    std::cout << "[PASS] SceneIO, MapGenerator & all default presets (" << presets.size() << ")\n";
+}
+
 void benchInteractiveWarmReplans() {
     printHeader("4. Interactive Edits (30x20, 6 robots, 20 goals: cold vs 20x 1-wall edits)");
     constexpr int iters = 20;
@@ -635,6 +708,7 @@ int main() {
     testSelectiveDistanceCache();
     testReplanSubset();
     testPlanOrchestrator();
+    testSceneIOAndGenerator();
     benchScalingGoals();
     benchScalingRobots();
     benchScalingGridSize();

@@ -1,22 +1,18 @@
 // ============================================================================
 // ui/Renderer.hpp
-// Dessine le World, les chemins, les robots animés et le HUD dans SFML.
+// Dessine le World, les chemins et les robots animés dans la vue SFML de la grille.
 // Ne MODIFIE jamais le World : il ne fait que lire.
 // ============================================================================
 #pragma once
 #include <cstddef>
 #include <optional>
-#include <string_view>
 #include <SFML/Graphics.hpp>
 #include "core/World.hpp"
-#include "sim/Profiler.hpp"
 #include "sim/Simulation.hpp"
 
 namespace mapf {
 
 struct RenderUiState {
-    FrameStats frameStats;
-    std::string_view modeLabel;
     int editModeIndex = 0;            // 0=Wall, 1=Robot, 2=SharedGoal, 3=DedicatedGoal
     RobotId selectedRobot = ANY_ROBOT;
     std::optional<Cell> hoveredCell;
@@ -25,9 +21,9 @@ struct RenderUiState {
 
 class Renderer {
 public:
-    static constexpr float HUD_HEIGHT = 76.f;
-
     explicit Renderer(float cellSize);
+
+    static sf::Color robotColor(RobotId id);
 
     void draw(sf::RenderTarget& target,
               const World& world,
@@ -39,14 +35,11 @@ public:
     float cellSize() const { return cellSize_; }
 
 private:
-    static sf::Color robotColor(RobotId id);
-
     void drawGrid(sf::RenderTarget& t, const Grid& g);
     void drawHover(sf::RenderTarget& t, const World& w, const RenderUiState& ui);
     void drawGoals(sf::RenderTarget& t, const World& w, float animTimeSec);
     void drawPaths(sf::RenderTarget& t, const World& w, const Simulation& s);
     void drawRobots(sf::RenderTarget& t, const World& w, const Simulation& s, const RenderUiState& ui);
-    void drawHud(sf::RenderTarget& t, const World& w, const Simulation& s, const RenderUiState& ui);
 
     float cellSize_;
     sf::VertexArray gridQuads_{sf::Quads};

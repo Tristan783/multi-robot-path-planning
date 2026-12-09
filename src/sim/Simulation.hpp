@@ -25,6 +25,7 @@ public:
 
     void invalidatePlans();
     void clearItineraries() { itineraries_.clear(); }
+    void onWorldReplaced();
 
     void update(double dtSeconds);
 
@@ -36,6 +37,7 @@ public:
     bool isRunning() const  { return running_; }
     Time currentTime() const { return time_; }
     void setSecondsPerStep(double s) { secondsPerStep_ = s; }
+    double secondsPerStep() const { return secondsPerStep_; }
     float stepProgress() const {
         if (!running_ || secondsPerStep_ <= 0.0) return 0.0f;
         return static_cast<float>(std::clamp(accumulator_ / secondsPerStep_, 0.0, 1.0));

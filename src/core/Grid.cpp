@@ -34,6 +34,14 @@ void Grid::clear() {
     }
 }
 
+void Grid::resize(int width, int height) {
+    width_ = std::max(1, width);
+    height_ = std::max(1, height);
+    blocked_.assign(static_cast<std::size_t>(width_) * height_, 0);
+    log_.clear();
+    ++base_;
+}
+
 std::vector<Cell> Grid::neighbors(Cell c) const {
     std::vector<Cell> result;
     if (!inBounds(c)) return result;

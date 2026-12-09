@@ -121,7 +121,6 @@ void Renderer::draw(sf::RenderTarget& target,
     drawGoals(target, world, ui.animTimeSec);
     drawPaths(target, world, sim);
     drawRobots(target, world, sim, ui);
-    drawHud(target, world, sim, ui);
 }
 
 Cell Renderer::worldToCell(sf::Vector2f worldPos) const {
@@ -211,6 +210,13 @@ void Renderer::drawGrid(sf::RenderTarget& t, const Grid& g) {
     t.draw(gridQuads_);
     t.draw(gridLines_);
     t.draw(wallDetails_);
+
+    sf::RectangleShape border({w * cellSize_, h * cellSize_});
+    border.setPosition(0.f, 0.f);
+    border.setFillColor(sf::Color::Transparent);
+    border.setOutlineThickness(1.5f);
+    border.setOutlineColor(sf::Color(46, 58, 84));
+    t.draw(border);
 }
 
 void Renderer::drawHover(sf::RenderTarget& t, const World& w, const RenderUiState& ui) {
@@ -434,140 +440,6 @@ void Renderer::drawRobots(sf::RenderTarget& t,
             t.draw(label);
         }
     }
-}
-
-void Renderer::drawHud(sf::RenderTarget& t,
-                       const World& w,
-                       const Simulation& s,
-                       const RenderUiState& ui) {
-    const float hudY = w.grid().height() * cellSize_;
-    const float hudW = w.grid().width() * cellSize_;
-
-    sf::RectangleShape bg({hudW, HUD_HEIGHT});
-    bg.setPosition(0.f, hudY);
-    bg.setFillColor(sf::Color(13, 17, 25));
-    t.draw(bg);
-
-    sf::RectangleShape sep({hudW, 1.5f});
-    sep.setPosition(0.f, hudY);
-    sep.setFillColor(sf::Color(37, 48, 71));
-    t.draw(sep);
-
-    if (!fontLoaded_) return;
-
-    int doneGoals = 0;
-    for (const Goal& g : w.goals()) {
-        if (g.done) ++doneGoals;
-    }
-
-    std::size_t makespan = 0;
-    for (const Path& p : s.plans()) {
-        if (p.size() > 1) {
-            makespan = std::max(makespan, p.size() - 1);
-        }
-    }
-
-    // Badge PLAY / PAUSE
-    const bool playing = s.isRunning();
-    sf::RectangleShape badge({58.f, 18.f});
-    badge.setPosition(10.f, hudY + 8.f);
-    badge.setFillColor(playing ? sf::Color(16, 185, 129) : sf::Color(245, 158, 11));
-    t.draw(badge);
-
-    sf::Text badgeText(playing ? "PLAY" : "PAUSE", font_, 12);
-    badgeText.setFillColor(sf::Color(13, 17, 25));
-    badgeText.setStyle(sf::Text::Bold);
-    const sf::FloatRect bb = badgeText.getLocalBounds();
-    badgeText.setOrigin(bb.left + bb.width * 0.5f, bb.top + bb.height * 0.5f);
-    badgeText.setPosition(10.f + 29.f, hudY + 8.f + 9.f);
-    t.draw(badgeText);
-
-    const FrameStats& stats = ui.frameStats;
-    char line1[256];
-    const std::string modeStr(ui.modeLabel);
-    std::snprintf(line1, sizeof(line1),
-                  "FPS:%4.0f  Frame:%5.2fms  Render:%4.2fms  |  Mode:%-13s  |  t=%d/%zu  R:%zu  G:%d/%zu",
-                  stats.fps,
-                  stats.frame.emaMs,
-                  stats.render.emaMs,
-                  modeStr.c_str(),
-                  s.currentTime(),
-                  makespan,
-                  w.robots().size(),
-                  doneGoals,
-                  w.goals().size());
-
-    const ReplanStats& rs = s.replanStats();
-    char line2[256];
-    sf::Color line2Color(165, 178, 200);
-    if (rs.total.count == 0) {
-        std::snprintf(line2, sizeof(line2), "Replan #0  (edits plan automatically, or press R)");
-    } else {
-        std::snprintf(line2, sizeof(line2),
-                      "Replan #%zu  Tot:%5.2f (avg %5.2f max %5.2f)  Cache:%4.2f/%4.2f  Assign:%5.2f/%5.2f  Plan:%5.2f/%5.2f ms",
-                      rs.total.count,
-                      rs.total.lastMs,
-                      rs.total.emaMs,
-                      rs.total.maxMs,
-                      rs.cache.lastMs,
-                      rs.cache.emaMs,
-                      rs.assign.lastMs,
-                      rs.assign.emaMs,
-                      rs.plan.lastMs,
-                      rs.plan.emaMs);
-        if (rs.total.lastMs < 8.0) {
-            line2Color = sf::Color(52, 211, 153);
-        } else if (rs.total.lastMs <= 16.0) {
-            line2Color = sf::Color(251, 191, 36);
-        } else {
-            line2Color = sf::Color(251, 113, 133);
-        }
-    }
-
-    const OrchestratorStatus& os = s.orchestratorStatus();
-    const char* lvlStr = "L0";
-    switch (os.lastLevel) {
-        case ReplanLevel::None:           lvlStr = "L0"; break;
-        case ReplanLevel::LocalRepair:    lvlStr = "L1"; break;
-        case ReplanLevel::ReplanPaths:    lvlStr = "L2"; break;
-        case ReplanLevel::FullReoptimize: lvlStr = "L3"; break;
-    }
-    const int driftPct = static_cast<int>(std::round(os.driftRatio * 100.0));
-
-    char line3[256];
-    if (rs.total.count > 0 && rs.total.emaMs > 0.0) {
-        const char* domName = "Cache";
-        double domMs = rs.cache.emaMs;
-        if (rs.assign.emaMs > domMs) {
-            domName = "Assign";
-            domMs = rs.assign.emaMs;
-        }
-        if (rs.plan.emaMs > domMs) {
-            domName = "Plan";
-            domMs = rs.plan.emaMs;
-        }
-        const int pct = std::min(100, static_cast<int>(std::round(100.0 * domMs / rs.total.emaMs)));
-        std::snprintf(line3, sizeof(line3),
-                      "Orch:%s (L1:%zu L2:%zu L3:%zu) Drift:%d%% Stale:%zu  |  Bottleneck:%s(%d%%)  |  F11:Full",
-                      lvlStr, os.level1Count, os.level2Count, os.level3Count,
-                      driftPct, os.staleGoals, domName, pct);
-    } else {
-        std::snprintf(line3, sizeof(line3),
-                      "Orch:%s (L1:%zu L2:%zu L3:%zu) Drift:%d%% Stale:%zu  |  [1-4]Mode [Space]Play [R]Plan [F11]Full",
-                      lvlStr, os.level1Count, os.level2Count, os.level3Count,
-                      driftPct, os.staleGoals);
-    }
-
-    auto drawTextLine = [&](const char* str, float xOffset, float yOffset, sf::Color color) {
-        sf::Text text(str, font_, 13);
-        text.setFillColor(color);
-        text.setPosition(xOffset, hudY + yOffset);
-        t.draw(text);
-    };
-
-    drawTextLine(line1, 78.f, 9.f,  sf::Color(226, 232, 240));
-    drawTextLine(line2, 10.f, 30.f, line2Color);
-    drawTextLine(line3, 10.f, 50.f, sf::Color(148, 163, 184));
 }
 
 }  // namespace mapf
