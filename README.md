@@ -26,7 +26,7 @@ cmake --build build -j
 ### Contrôles rapides
 - **Panneau latéral** : outils d'édition, `Play/Pause/Step`, vitesse, presets (`presets/`), générateur de cartes, métriques profiler & orchestrateur.
 - **Souris sur la grille** : clic gauche = placer, clic droit = effacer, molette = zoom vers le curseur, clic milieu (ou `Alt + clic gauche`) = déplacer la caméra.
-- **Raccourcis clavier** : `1–4` changer d'outil, `Space` Play/Pause, `R` replanification complète, `BackSpace` reset, `C` effacer la carte, `F11` plein écran.
+- **Raccourcis clavier** : `1–4` changer d'outil, `Space` Play/Pause, `R` replanification complète, `BackSpace` reset, `C` effacer la carte.
 
 ---
 

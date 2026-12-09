@@ -3,12 +3,17 @@
 #include <imgui.h>
 #include <algorithm>
 
-namespace mapf {
+#ifdef _WIN32
+#ifndef NOMINMAX
+#define NOMINMAX
+#endif
+#ifndef WIN32_LEAN_AND_MEAN
+#define WIN32_LEAN_AND_MEAN
+#endif
+#include <windows.h>
+#endif
 
-namespace {
-constexpr unsigned INITIAL_WIN_W = 1300;
-constexpr unsigned INITIAL_WIN_H = 760;
-}  // namespace
+namespace mapf {
 
 App::App(int gridW, int gridH, float cellSize)
     : world_(gridW, gridH),
@@ -16,7 +21,46 @@ App::App(int gridW, int gridH, float cellSize)
       renderer_(cellSize),
       input_(world_, sim_, renderer_) {
     sidebar_.init();
-    createWindow(false);
+
+    sf::ContextSettings settings;
+    settings.antialiasingLevel = 8;
+
+    const sf::VideoMode desktop = sf::VideoMode::getDesktopMode();
+    const unsigned initW = std::max(1280u, static_cast<unsigned>(desktop.width * 0.92f));
+    const unsigned initH = std::max(720u, static_cast<unsigned>(desktop.height * 0.88f));
+
+    window_.create(sf::VideoMode(initW, initH),
+                   "Multi-Robot Path Planning Lab",
+                   sf::Style::Default,
+                   settings);
+    window_.setFramerateLimit(60);
+
+#ifdef _WIN32
+    ShowWindow(window_.getSystemHandle(), SW_MAXIMIZE);
+#endif
+
+    if (ImGui::SFML::Init(window_, false)) {
+        ImGuiIO& io = ImGui::GetIO();
+        const char* fontCandidates[] = {
+            "C:/Windows/Fonts/segoeui.ttf",
+            "C:/Windows/Fonts/arial.ttf",
+            "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+        };
+        bool fontLoaded = false;
+        for (const char* path : fontCandidates) {
+            if (io.Fonts->AddFontFromFileTTF(path, 17.0f) != nullptr) {
+                fontLoaded = true;
+                break;
+            }
+        }
+        if (!fontLoaded) {
+            io.Fonts->AddFontDefault();
+        }
+        (void)ImGui::SFML::UpdateFontTexture();
+        imguiInitialized_ = true;
+        sidebar_.applyTheme();
+    }
+
     resetCameraToGrid();
 }
 
@@ -25,31 +69,6 @@ App::~App() {
         ImGui::SFML::Shutdown(window_);
         imguiInitialized_ = false;
     }
-}
-
-void App::createWindow(bool fullscreen) {
-    if (imguiInitialized_) {
-        ImGui::SFML::Shutdown(window_);
-        imguiInitialized_ = false;
-    }
-
-    sf::ContextSettings settings;
-    settings.antialiasingLevel = 8;
-
-    const sf::VideoMode mode = fullscreen
-        ? sf::VideoMode::getDesktopMode()
-        : sf::VideoMode(INITIAL_WIN_W, INITIAL_WIN_H);
-    const sf::Uint32 style = fullscreen ? sf::Style::Fullscreen : sf::Style::Default;
-
-    window_.create(mode, "Multi-Robot Path Planning Lab", style, settings);
-    window_.setFramerateLimit(60);
-    fullscreen_ = fullscreen;
-
-    if (ImGui::SFML::Init(window_)) {
-        imguiInitialized_ = true;
-        sidebar_.applyDarkTheme();
-    }
-    updateCameraViewport(window_.getSize().x, window_.getSize().y);
 }
 
 void App::updateCameraViewport(unsigned winW, unsigned winH) {
@@ -112,12 +131,12 @@ void App::run() {
                 continue;
             }
             if (e.type == sf::Event::Resized) {
-                updateCameraViewport(e.size.width, e.size.height);
-                continue;
-            }
-            if (e.type == sf::Event::KeyPressed && e.key.code == sf::Keyboard::F11) {
-                createWindow(!fullscreen_);
-                resetCameraToGrid();
+                if (needsInitialFit_) {
+                    resetCameraToGrid();
+                    needsInitialFit_ = false;
+                } else {
+                    updateCameraViewport(e.size.width, e.size.height);
+                }
                 continue;
             }
 
@@ -195,10 +214,6 @@ void App::run() {
             if (actions.fitView) {
                 resetCameraToGrid();
             }
-            if (actions.toggleFullscreen) {
-                createWindow(!fullscreen_);
-                resetCameraToGrid();
-            }
         }
 
         {
@@ -207,7 +222,7 @@ void App::run() {
         }
         {
             ScopedTimer t(frameStats_.render);
-            window_.clear(sf::Color(12, 15, 22));
+            window_.clear(sf::Color(15, 18, 25));
             window_.setView(gridView_);
 
             RenderUiState ui;

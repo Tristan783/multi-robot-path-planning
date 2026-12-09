@@ -6,6 +6,7 @@
 #pragma once
 #include <cstddef>
 #include <optional>
+#include <unordered_map>
 #include <SFML/Graphics.hpp>
 #include "core/World.hpp"
 #include "sim/Simulation.hpp"
@@ -48,6 +49,7 @@ private:
     int cachedGridW_ = 0;
     int cachedGridH_ = 0;
     std::size_t cachedWallJournal_ = static_cast<std::size_t>(-1);
+    std::unordered_map<RobotId, float> robotAngleDeg_;
     sf::Font font_;
     bool fontLoaded_ = false;
 };

@@ -11,17 +11,16 @@
 namespace mapf {
 
 struct SidebarActions {
-    bool fitView          = false;
-    bool toggleFullscreen = false;
-    bool worldReplaced    = false;
+    bool fitView       = false;
+    bool worldReplaced = false;
 };
 
 class SidebarUI {
 public:
-    static constexpr float SIDEBAR_WIDTH = 340.f;
+    static constexpr float SIDEBAR_WIDTH = 380.f;
 
     void init();
-    void applyDarkTheme();
+    void applyTheme();
     void refreshPresets();
 
     SidebarActions draw(unsigned winW,
@@ -35,7 +34,7 @@ private:
     std::string presetsDir_;
     std::vector<PresetInfo> presets_;
     int selectedPresetIdx_ = -1;
-    char saveNameBuf_[128] = "my_scene";
+    char saveNameBuf_[128] = "ma_scene";
     std::string statusBanner_;
     GeneratorParams genParams_;
 };

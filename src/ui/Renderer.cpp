@@ -379,25 +379,30 @@ void Renderer::drawRobots(sf::RenderTarget& t,
         const float cy = (gy + 0.5f) * cellSize_;
         const sf::Color col = robotColor(robot.id);
 
-        // Ombre douce
-        const float shadowR = cellSize_ * 0.36f;
-        sf::CircleShape shadow(shadowR);
-        shadow.setOrigin(shadowR, shadowR);
-        shadow.setPosition(cx + 1.5f, cy + 2.5f);
-        shadow.setFillColor(sf::Color(0, 0, 0, 115));
-        t.draw(shadow);
+        auto [angIt, inserted] = robotAngleDeg_.try_emplace(robot.id, 0.f);
+        if (dirX != 0.f || dirY != 0.f) {
+            const float targetDeg = std::atan2(dirY, dirX) * (180.f / 3.14159265f);
+            if (inserted) {
+                angIt->second = targetDeg;
+            } else {
+                float diff = targetDeg - angIt->second;
+                while (diff > 180.f)  diff -= 360.f;
+                while (diff < -180.f) diff += 360.f;
+                angIt->second += diff * 0.28f;
+            }
+        }
+        const float angle = angIt->second;
 
-        // Halo coloré
-        const float auraR = cellSize_ * 0.44f;
-        sf::CircleShape aura(auraR);
-        aura.setOrigin(auraR, auraR);
-        aura.setPosition(cx, cy);
-        aura.setFillColor(sf::Color(col.r, col.g, col.b, 42));
-        t.draw(aura);
+        // Dimensions du rover vu de dessus
+        const float bodyL = cellSize_ * 0.66f;
+        const float bodyW = cellSize_ * 0.50f;
+        const float trackL = cellSize_ * 0.60f;
+        const float trackW = cellSize_ * 0.13f;
+        const float trackOffset = bodyW * 0.5f + trackW * 0.25f;
 
         // Anneau de sélection en mode DedicatedGoal
         if (ui.editModeIndex == 3 && robot.id == ui.selectedRobot) {
-            const float selR = cellSize_ * 0.45f;
+            const float selR = cellSize_ * 0.48f;
             sf::CircleShape sel(selR);
             sel.setOrigin(selR, selR);
             sel.setPosition(cx, cy);
@@ -408,32 +413,63 @@ void Renderer::drawRobots(sf::RenderTarget& t,
             t.draw(sel);
         }
 
-        // Châssis sombre avec bordure colorée
-        const float bodyR = cellSize_ * 0.32f;
-        sf::CircleShape body(bodyR);
-        body.setOrigin(bodyR, bodyR);
-        body.setPosition(cx, cy);
-        body.setFillColor(sf::Color(18, 23, 34));
-        body.setOutlineThickness(std::max(2.2f, cellSize_ * 0.085f));
-        body.setOutlineColor(col);
-        t.draw(body);
+        // Ombre portée orientée
+        sf::RectangleShape shadow({bodyL + 3.f, bodyW + trackW});
+        shadow.setOrigin((bodyL + 3.f) * 0.5f, (bodyW + trackW) * 0.5f);
+        shadow.setPosition(cx + 2.f, cy + 3.f);
+        shadow.setRotation(angle);
+        shadow.setFillColor(sf::Color(0, 0, 0, 115));
+        t.draw(shadow);
 
-        // Indicateur de direction si en mouvement vers une autre case
-        if (dirX != 0.f || dirY != 0.f) {
-            const float ledR = std::max(2.0f, cellSize_ * 0.07f);
-            sf::CircleShape led(ledR);
-            led.setOrigin(ledR, ledR);
-            led.setPosition(cx + dirX * (cellSize_ * 0.24f),
-                            cy + dirY * (cellSize_ * 0.24f));
-            led.setFillColor(sf::Color(255, 255, 255, 230));
-            t.draw(led);
-        }
+        // 2 chenilles latérales sombres
+        auto drawTrack = [&](float sideSign) {
+            sf::RectangleShape track({trackL, trackW});
+            track.setOrigin(trackL * 0.5f, trackW * 0.5f - sideSign * trackOffset);
+            track.setPosition(cx, cy);
+            track.setRotation(angle);
+            track.setFillColor(sf::Color(13, 17, 26));
+            track.setOutlineThickness(1.f);
+            track.setOutlineColor(sf::Color(46, 56, 77));
+            t.draw(track);
+        };
+        drawTrack(-1.f);
+        drawTrack(+1.f);
 
-        // Numéro du robot centré
+        // Châssis principal coloré
+        sf::RectangleShape chassis({bodyL, bodyW});
+        chassis.setOrigin(bodyL * 0.5f, bodyW * 0.5f);
+        chassis.setPosition(cx, cy);
+        chassis.setRotation(angle);
+        chassis.setFillColor(col);
+        chassis.setOutlineThickness(1.5f);
+        chassis.setOutlineColor(sf::Color(16, 20, 28));
+        t.draw(chassis);
+
+        // Panneau central sombre sur le toit (relief + contraste du numéro)
+        const float deckL = bodyL * 0.58f;
+        const float deckW = bodyW * 0.68f;
+        sf::RectangleShape deck({deckL, deckW});
+        deck.setOrigin(deckL * 0.5f + bodyL * 0.06f, deckW * 0.5f);
+        deck.setPosition(cx, cy);
+        deck.setRotation(angle);
+        deck.setFillColor(sf::Color(23, 28, 38));
+        t.draw(deck);
+
+        // Visière / barre avant lumineuse indiquant le sens de marche
+        const float visorL = bodyL * 0.14f;
+        const float visorW = bodyW * 0.66f;
+        sf::RectangleShape visor({visorL, visorW});
+        visor.setOrigin(visorL * 0.5f - bodyL * 0.35f, visorW * 0.5f);
+        visor.setPosition(cx, cy);
+        visor.setRotation(angle);
+        visor.setFillColor(sf::Color(242, 247, 255, 235));
+        t.draw(visor);
+
+        // Numéro du robot droit et centré
         if (fontLoaded_) {
-            const unsigned fontPx = std::max(10u, static_cast<unsigned>(cellSize_ * 0.38f));
+            const unsigned fontPx = std::max(10u, static_cast<unsigned>(cellSize_ * 0.36f));
             sf::Text label(std::to_string(robot.id), font_, fontPx);
-            label.setFillColor(sf::Color(240, 245, 255));
+            label.setFillColor(sf::Color(242, 246, 255));
             const sf::FloatRect b = label.getLocalBounds();
             label.setOrigin(b.left + b.width * 0.5f, b.top + b.height * 0.5f);
             label.setPosition(cx, cy);

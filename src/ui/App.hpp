@@ -21,7 +21,6 @@ public:
     void run();
 
 private:
-    void createWindow(bool fullscreen);
     void updateCameraViewport(unsigned winW, unsigned winH);
     void resetCameraToGrid();
 
@@ -39,7 +38,7 @@ private:
     bool isPanning_ = false;
     sf::Vector2i lastPanPixel_{0, 0};
 
-    bool fullscreen_ = false;
+    bool needsInitialFit_ = true;
     bool imguiInitialized_ = false;
     FrameStats frameStats_;
     int fpsFrames_ = 0;
